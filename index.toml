@@ -1857,6 +1857,11 @@ hash = "e1f4a53e3e52b534add5dd018597fefd345d9bd6350b9c46ef0ec281fc62af8e"
 metafile = true
 
 [[files]]
+file = "mods/better-simple-clouds.pw.toml"
+hash = "30372b4e976bdcdb4bb84110a8e2a74cbea3af4755180f1d9b91f2bd15042817"
+metafile = true
+
+[[files]]
 file = "mods/betterdays.pw.toml"
 hash = "f567df6f58cbb28cd6e28dfa72dde29ed8c787afc6e4694c797b0896fa07c8f6"
 metafile = true
