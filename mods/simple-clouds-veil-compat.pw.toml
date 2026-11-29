@@ -1,8 +1,0 @@
-name = "Simple Clouds Veil Compat"
-filename = "scveilfix-1.0.0.jar"
-side = "both"
-
-[download]
-url = "https://www.dropbox.com/scl/fi/640v8xhxtah5jwkq4vyqq/scveilfix-1.0.0.jar?rlkey=afka1pk8s0ob9yy218t1cjgg0&st=zmxhp97u&dl=0"
-hash-format = "sha256"
-hash = "4892081ab7bedcb5b4ab06e4e8c39ad434e52505b96587851d136cf25edc880c"

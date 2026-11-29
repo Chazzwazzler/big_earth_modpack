@@ -2672,11 +2672,6 @@ hash = "3a181c58191972f82c8d5b4f364d206da330acccc0fc4d3a4706d791e3cff7b1"
 metafile = true
 
 [[files]]
-file = "mods/simple-clouds-veil-compat.pw.toml"
-hash = "37bbb1135383bf6f23e5ac643e5c6ddd6f937be98ba50eaa70d22b9822a3dee0"
-metafile = true
-
-[[files]]
 file = "mods/simple-clouds.pw.toml"
 hash = "e312f9b01407aadff6d7a3b52d68e9d38f048e376cc6ceeb4789eaa6b1ad94cb"
 metafile = true
