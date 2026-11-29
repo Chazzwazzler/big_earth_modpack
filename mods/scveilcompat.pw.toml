@@ -1,8 +1,0 @@
-name = "scveilcompat"
-filename = "scveilfix-1.0.0.jar"
-side = "both"
-
-[download]
-url = "https://www.dropbox.com/scl/fi/640v8xhxtah5jwkq4vyqq/scveilfix-1.0.0.jar?rlkey=afka1pk8s0ob9yy218t1cjgg0&st=6j1nb3f8&dl=1"
-hash-format = "sha256"
-hash = "5c0440361ca84ee79e35e2386351df48bdf44ef2099e900c3444a97d5fc1b762"

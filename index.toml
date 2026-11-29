@@ -2657,11 +2657,6 @@ hash = "b9ceb0fa4707ced2e0467f334ce8b6cb2fd60c729b47aee065e2bb0d5b905189"
 metafile = true
 
 [[files]]
-file = "mods/scveilcompat.pw.toml"
-hash = "cc5e65b162275a90baa675b6c8fdcb6a35dc2396f99dbec5874db800dd2b806c"
-metafile = true
-
-[[files]]
 file = "mods/searchables.pw.toml"
 hash = "ce9ddada6ffd55a512149cc474c6a453281a997a5fdf1b7b4a2cc73f875e704a"
 metafile = true
