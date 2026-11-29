@@ -2673,7 +2673,7 @@ metafile = true
 
 [[files]]
 file = "mods/simple-clouds-veil-compat.pw.toml"
-hash = "d331bae4f248a501284779d4ca55cf8246f8b50c1145c4548e9f92685d641310"
+hash = "37bbb1135383bf6f23e5ac643e5c6ddd6f937be98ba50eaa70d22b9822a3dee0"
 metafile = true
 
 [[files]]
