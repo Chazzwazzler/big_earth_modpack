@@ -1,0 +1,13 @@
+name = "Oculus/Iris For Simple Clouds"
+filename = "oculus_for_simpleclouds-1.1.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/8WzyyTkv/versions/KtfFtspE/oculus_for_simpleclouds-1.1.3.jar"
+hash-format = "sha512"
+hash = "14269cc13ba654233085713fd764786f6d4ede75888f46e30f3437934edd78cbdc51b0813534393e202bcd30c8714a9aea59f7c8f2cc08bd1301ecb592808dc6"
+
+[update]
+[update.modrinth]
+mod-id = "8WzyyTkv"
+version = "KtfFtspE"
