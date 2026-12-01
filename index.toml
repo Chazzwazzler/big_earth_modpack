@@ -1077,10 +1077,6 @@ file = "config/jei/server/world/default/jei-server.ini"
 hash = "729cd9f0817c7870e5c22d77b4db4b5f98d78c86c6f3214dcb777f5e720ee703"
 
 [[files]]
-file = "config/jei/world/local/New World/lookupHistory.json"
-hash = "b851d63ac170047b232b1eaa66559e1a205718fcf6e2cdb1b8ba2146d2b28153"
-
-[[files]]
 file = "config/jeresources-common.toml"
 hash = "0634dbe9d480377d0bf6cd9f15549d156a7563fefd48d79c69a8214477418bf1"
 
@@ -2152,6 +2148,11 @@ hash = "d89b50af502aab4416e07fa8f92433a18fac11285fe1c39ebccea610dbfdd1e7"
 metafile = true
 
 [[files]]
+file = "mods/dsbg.pw.toml"
+hash = "f9303b440836a7cfa24b6f747d463d95817db9aa43bc551d85adf5bbf945db7b"
+metafile = true
+
+[[files]]
 file = "mods/dungeons-and-taverns-ancient-city-overhaul.pw.toml"
 hash = "d92fc8263e986d682e6a207e434cbffc2844ea180e916553b280033d560d7c89"
 metafile = true
@@ -2278,7 +2279,7 @@ metafile = true
 
 [[files]]
 file = "mods/flerovium.pw.toml"
-hash = "875d85990bd50cc8dd7bc3e1699b722e7aa1a78704a6ade47952e7e971daf951"
+hash = "11c3f6b928ad06a3bd294684aa9c7bec509fc1ca336bb279312e2728fa91c6a7"
 metafile = true
 
 [[files]]
@@ -2588,7 +2589,7 @@ metafile = true
 
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
-hash = "5436ac58906c5eb870d3b75fb79b36d6a79ba55e32bb6ee3f198fe6d519b8b86"
+hash = "195f7b3fc29f010350348c0a89166fff363880e93cb3a0fa5873ef7fce7b5faf"
 metafile = true
 
 [[files]]
@@ -2673,7 +2674,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "2a001cdb3d5ac4970d422914083c27380eba8ebd40dfd435754fe6566ba78beb"
+hash = "fd7473a15dd771e7a7f53159840799afffc62dda2abc4ee95d7ee0cbeac569b2"
 metafile = true
 
 [[files]]
