@@ -10,7 +10,7 @@ hash = "673650f936cb3b0a2f93ce09d81be10748b1b203c19e8176b4eefc1964a0cf3a"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "46371a72850e2e21e8587324e1ea17ffa6c30264e3bfc4bc4d59756b8be88e7e"
+hash = "ca61e1230aa4bc0dbb8555a7e65ba015664a332a242b5756e7ed1792236d9248"
 
 [[files]]
 file = "config/MouseTweaks.cfg"
@@ -87,14 +87,6 @@ hash = "aeedd65c113ba7e1442e4106f0ca0f95728f4addd39ae90a84f50aff2de7c538"
 [[files]]
 file = "config/ambientsounds-client.json"
 hash = "c98f572839ace55b0792042fa4b984311e7d876abdaccfc8a4694f5bebad766c"
-
-[[files]]
-file = "config/amendments-client.toml"
-hash = "bf90621c3344ae3af8be4784c78c69b2a64080922e7c7fe9ff584842c160ba63"
-
-[[files]]
-file = "config/amendments-common.toml"
-hash = "0c067996255d7487c6194590d2c3ef8620a1a4147d92571878e1dbe682607cc7"
 
 [[files]]
 file = "config/appleskin-client.toml"
@@ -429,6 +421,18 @@ file = "config/betterdays-common.toml"
 hash = "9ede454326694ca4d572ae7f72fd15a88ae43e7a08610f8ddaf9d18ed3cafece"
 
 [[files]]
+file = "config/bettersimpleclouds-client.toml"
+hash = "b97558fd47a7253368f183b73a5a562f6873868526397199b6fd4f792efabd7f"
+
+[[files]]
+file = "config/bettersimpleclouds-common.toml"
+hash = "90aac98a8d3f144a1d126b168e3bb77ebd8cbd40d5bb89a5740a7d1967e092ac"
+
+[[files]]
+file = "config/bettersimpleclouds-server.toml"
+hash = "e9b8cfe1f9f353682b5a5d952724c6841c8e11ef978dbe16151c92f99371fba5"
+
+[[files]]
 file = "config/bits_n_bobs-common.toml"
 hash = "ef974c139b71fdbc4cc14048f46150ff95e8d9911d32a0f5c5bd0b393742fb80"
 
@@ -446,7 +450,7 @@ hash = "cf7e8f3ae75a942e0c8b62f14fa68df3963b47c9c38895c2d7ba59c2bcb079ab"
 
 [[files]]
 file = "config/c2me.toml"
-hash = "28b236384403f25c44ce2398af40fd9fa48e7207f3d5fe9c6ecc8c23ba49a8cd"
+hash = "caa6f0c6671fc5cc19453a69f9e162b0ac9b8c5dffad9c5e8efa53746ce7ddc0"
 
 [[files]]
 file = "config/carryon-client.toml"
@@ -514,7 +518,7 @@ hash = "1c632f62c30f4e1223669267196d2ff1a2c03e400bf565ff4fe81e20c7cd2bdf"
 
 [[files]]
 file = "config/create-server.toml"
-hash = "f1a3edd31cdcf2b602b7d51d1fe8ba5e88d6403580ba382ba4cbfab1ecb3a365"
+hash = "b0fd87e65b3ee9bb64c4aab722d4ebd18854c99e6535cf68a4d89d1274dac7f6"
 
 [[files]]
 file = "config/create-stuff-additions.toml"
@@ -585,10 +589,6 @@ file = "config/create_submarine-common.toml"
 hash = "2006c2386eb1b281d3b2e64aeaf73f9970a84a680d0c15d54cf9b134e4c29b15"
 
 [[files]]
-file = "config/create_submarine-server-1.toml.bak"
-hash = "f35da6f844926c0abdff24de5c0ed60658617e443157b9a1e12a492e83134a45"
-
-[[files]]
 file = "config/create_submarine-server.toml"
 hash = "c2e908421529151045b27a11ecc985bde51c30ae0620d8a030a98e2671c81895"
 
@@ -610,7 +610,7 @@ hash = "ed1f99827104bc23ebb8b1fbaa42dd7c298cbd0ac7c7068a115bb8247ffc1e01"
 
 [[files]]
 file = "config/createdieselgenerators-client.toml"
-hash = "f5a9c7e31e704d9ee81cad29080f5301a96bf92518e0c51f77b17b14ce3985e7"
+hash = "ad918d34c7a71c6138632525163a6e2975831ee19fb27814ba403eef45ea2bb6"
 
 [[files]]
 file = "config/createdieselgenerators-common.toml"
@@ -618,7 +618,7 @@ hash = "be7551d5b0d7f454c5fb33539429e3a389343f80eb2af6de95bde442a13b9c92"
 
 [[files]]
 file = "config/createdieselgenerators-server.toml"
-hash = "674cc1290b257251ed29107ce56e5059152ee7f75f8d13d5739d61a34db58486"
+hash = "ec2f368264e8c9a32d7c16c27b10007109c30ed502271d5cedea175bc9879c26"
 
 [[files]]
 file = "config/createpropulsion-client.toml"
@@ -745,14 +745,6 @@ file = "config/cristellib/nullscape/structure_toggle_config.json5"
 hash = "d12e2a741dc0ab4336291c1a7c396d19a312223e3cf382d202f32178b0bf0c46"
 
 [[files]]
-file = "config/cristellib/rocketnautics_addon/structure_placement_config.json5"
-hash = "547ae4bc43528f5a35d075ef8426959d6a3fb11065b519ebcba7db2e05480b28"
-
-[[files]]
-file = "config/cristellib/rocketnautics_addon/structure_toggle_config.json5"
-hash = "e5099d9126eca9b5f8066c5f92c13d23a49b66989a556ea9508b0216fc4e00c1"
-
-[[files]]
 file = "config/cristellib/supplementaries/structure_placement_config.json5"
 hash = "5bf7dd3121a172ab0209680d384a08008d5a2469f59e40178c8db110c5ce52f0"
 
@@ -798,11 +790,15 @@ hash = "3c34cf9f7918c6a9ec15b14a87aa4570a751c1688f8ac01cb2e9acfb9392a734"
 
 [[files]]
 file = "config/cwb.json"
-hash = "cbbefefabc33f6fe1d8144dba1862d0677f5c5da966bd2e3b8fe2d76c7068db4"
+hash = "1ee33320f192e8e292114228f0ebd8651f6111c928dafc3fa883c75ee25f52e5"
 
 [[files]]
 file = "config/defaultoptions-common.toml"
-hash = "04e8f5e0f15baa2edae956fe4b8282e8382b94027c6dcc4f3c45f7b13c953e36"
+hash = "66824a5bdb5f108d35e67aed464af6a8491a0ede40bb6c0010213d4aee6623c1"
+
+[[files]]
+file = "config/defaultoptions/keybindings.txt"
+hash = "a1d8713c501dd7907bbed84660c8b85204b15d102215869dcf6220adcf2ef6ef"
 
 [[files]]
 file = "config/do_a_barrel_roll-client.json"
@@ -869,12 +865,8 @@ file = "config/everycomp-common.toml"
 hash = "0c9e53beefd9e8f6e081ee7f7283c66a870e0c41e5c4512cd508ae5aa01e5362"
 
 [[files]]
-file = "config/everycomp-entries-1.toml.bak"
-hash = "767328db55f3041d250eaecea1dffb6cc18066a46a0709381660af0739f46020"
-
-[[files]]
 file = "config/everycomp-entries.toml"
-hash = "068d774851d1b6879b1ff1bcd3bac1d87eca8ff0747874bdd6da81d997685f09"
+hash = "bb67e6f61cb2b93202bd53f1b0a0872f31876909c60fb0bf0edaa639e2523ec6"
 
 [[files]]
 file = "config/everycomp-hazardous.toml"
@@ -882,7 +874,7 @@ hash = "690479feb778b02366b4def6f58586dca088b9472065a0a9d373101d66698ccd"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "4aa9b92b44ce5cc2ba19d8bdc14049e6f0eed25eeb94a8f63a9276f41a102e8d"
+hash = "192c2802926d02a8a1156cf550a3749f008d99ca2e329be7452c28aa1b2eec8e"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -890,15 +882,23 @@ hash = "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880"
 
 [[files]]
 file = "config/fancymenu/customizablemenus.txt"
-hash = "fe49f405fc36bb7da04e3555358e50c1452f7806d8d9a214eeb6d4b879f18c58"
+hash = "c7be5611ad2b5ef1e821c1fe2cdbe8d04af6968638e3b9f445b27cf5105ed0a9"
 
 [[files]]
 file = "config/fancymenu/customization/options_screen_layout.txt"
-hash = "c417bcb3f23a2818169bbd209908a6c08e10acf450703d747e9d6b97e6cc2c3a"
+hash = "972f8b4aaf9841f860bd9859a799069b7015ffe456cc493da091fcb690229b20"
+
+[[files]]
+file = "config/fancymenu/customization/options_screen_layout_1.txt"
+hash = "dd1ab2e818e0ad8acbe8a004df1ad25378262b78842635007c973ea10b105961"
+
+[[files]]
+file = "config/fancymenu/customization/pause_screen_layout.txt"
+hash = "caf85df0d5b21055a779bb88a80faa45cba609c5cac198c5b85a03026b3c5e50"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "49b6978f75932d1496db3577368017e463c593a970bf1d9816c1cbcd38390762"
+hash = "efdb0672f22317e0525a3e985fbd5edef4f5bab0594f73b61635453796794bd2"
 
 [[files]]
 file = "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
@@ -910,7 +910,7 @@ hash = "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0"
 
 [[files]]
 file = "config/fancymenu/options.txt"
-hash = "04293aaea2a76348ae9a82ef51070aae2481713242bfcc34a333809b6740e62a"
+hash = "e5c00ee3510bef30bada4b618b27c08d183cfc62e4bc7fb9105553b841b5be74"
 
 [[files]]
 file = "config/fancymenu/profile.json"
@@ -926,7 +926,7 @@ hash = "1e7505231b9d99e6315845043ce810dfc7004ce1d8f5a4ceddb4ecb96c03ac50"
 
 [[files]]
 file = "config/fancymenu/ui_themes/dark.json"
-hash = "01e2a3b5d250c0259a7f97f0d353785bfeab6d7ee2e147c16bb910f1d23e9498"
+hash = "ca080a805352af88f9cb67dd3e1714a0492d225bc3d69bab09be2285c8d84fe3"
 
 [[files]]
 file = "config/fancymenu/ui_themes/dark_high_contrast.json"
@@ -981,6 +981,10 @@ file = "config/fml.toml"
 hash = "cc127c6067eb9e23289edc1c774afd71456456eef06c688af6731a72d3bba5e5"
 
 [[files]]
+file = "config/foundation-common.toml"
+hash = "adaf274b358b45a73a4eba111f4e578b6f70994ee23b95eee19e21e311e8be93"
+
+[[files]]
 file = "config/furniture-common.toml"
 hash = "97886cffde2861e344841317c31985bc7dea2da568da64b13f6582fe47ea36c5"
 
@@ -1019,6 +1023,10 @@ hash = "c5d55692e9263bbc5f9e9e372e7b85824d4f9042d40ae7fedd8f8149d0fa1fad"
 [[files]]
 file = "config/irisflw-client.toml"
 hash = "b4bef9c640b01cebf7d8c1883b612d4b56b624df7438e2d718773a8321030de0"
+
+[[files]]
+file = "config/item_obliterator.json5"
+hash = "554edb2ce54ce7f21ebede3d968d04551fc64fe1d4de5bdc30876dd5ebdf96b6"
 
 [[files]]
 file = "config/jade/hide-blocks.json"
@@ -1066,7 +1074,7 @@ hash = "e64349cae34367965848d7fb390dcd6a52d23c012c4711005a70084d958cee67"
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "439a79992ca55f35bcce55877b5dd4a346da0ca7c256e1874ec98476005d2626"
+hash = "2d3f2a42ef55c765f63b8acd812175b38940a2581851dab4beafc99406972cf5"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
@@ -1102,7 +1110,7 @@ hash = "8c678ba77a5ab38d8414c5fc8040b05b8fbfa8068a294ffa2e1c586d933a7691"
 
 [[files]]
 file = "config/keybindhider.json"
-hash = "9e3009c0284ca06fe53808fa23bbff1eba52a886e3722dfd779c88669940ebff"
+hash = "990e332fc68ad4c05bc2a3a2283353b47f304caa7cb5b2e0f8aed7ea22c6a31e"
 
 [[files]]
 file = "config/kiwi-client.yaml"
@@ -1133,6 +1141,10 @@ file = "config/lambdynlights.toml"
 hash = "fdd6958ff17541c8d1c891bd1602088bb6888f41229e966387a07311f32ec6d9"
 
 [[files]]
+file = "config/ldfix-common.toml"
+hash = "f99c631f4b4054062f992e8b7bf337577852d26d4ee7fe1dfbb0a36fb223a1f6"
+
+[[files]]
 file = "config/lithium.properties"
 hash = "6cf6f83720071fd1657c8e79b357caf68d40f410ae123e5f922483eb1d1d25be"
 
@@ -1147,6 +1159,10 @@ hash = "13c8ff84fccbda6383fad46fc317d7ce98b8a628dc8ea94aa1e74ab6221ac1c9"
 [[files]]
 file = "config/loconautics-experimental.toml"
 hash = "ead9b5e4388412ef4f15d54e301114980a5987cf821035d0d151b9e3054f3dd8"
+
+[[files]]
+file = "config/loconautics-server.toml"
+hash = "621e67ff15eae00c484db181fdcd16a791315f69b8abe95a41d4a75fc1a7461b"
 
 [[files]]
 file = "config/lodestone-client.toml"
@@ -1182,7 +1198,7 @@ hash = "ee24e2b1bc100942a1c605f996255742cd6a5bb3662877aa906bc301100ccf27"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
-hash = "f5a0f49486f11b4b5ce143b5f81729e018dac9425ccb2766134a5a84f1a2256f"
+hash = "f90b2798802e9e6d6e5316d37d27de69c55f5742dcf416c5bb8eb2b37a15aaa1"
 
 [[files]]
 file = "config/moonlight-client.toml"
@@ -1201,24 +1217,16 @@ file = "config/mortaar-server.toml"
 hash = "73a3c917c3c533b7c254c7aee75c87e5a81988e52e8d108cf21d9c47c6ab54d7"
 
 [[files]]
+file = "config/necronomicon.json5"
+hash = "f97fc5ae7dd7d312e86ecddf2e4491fee3e3a16b7a26cbb3aa078fdd3255c4df"
+
+[[files]]
 file = "config/neoforge-client.toml"
-hash = "a5f0eb38f8daf8574f7672a8393a0ab5c668d6ec6e7ae43fc8669e928786929d"
-
-[[files]]
-file = "config/neoforge-common-1.toml.bak"
-hash = "e6f7578cf8c11ade0a47e36bf3863fc96f84cdf4bb679c0fceabb1e8a2f42399"
-
-[[files]]
-file = "config/neoforge-common-2.toml.bak"
-hash = "0f6d56b78517db000f8326f434f10c3c6ebcb5504fe632123e8e740df397805b"
-
-[[files]]
-file = "config/neoforge-common-3.toml.bak"
-hash = "e6f7578cf8c11ade0a47e36bf3863fc96f84cdf4bb679c0fceabb1e8a2f42399"
+hash = "dc598761b3026aff39bcd82199e4f054a577f4fb5e5bfae0ef845a98f15823d7"
 
 [[files]]
 file = "config/neoforge-common.toml"
-hash = "0f6d56b78517db000f8326f434f10c3c6ebcb5504fe632123e8e740df397805b"
+hash = "890c14adf17ad566f490ba49b8464bbacc8067d65e262dfd85957838b16eb386"
 
 [[files]]
 file = "config/neoforge-server.toml"
@@ -1348,14 +1356,6 @@ file = "config/ritchiesprojectilelib-server.toml"
 hash = "0118936ae0375d6c318582b47e0cf631540ba683d4a5db25a3ca7f090eda54c1"
 
 [[files]]
-file = "config/rocketnautics-client.toml"
-hash = "f91e4c3bd5bddd202be7fdd86218b94df8748106105956ecdfeed956557a4262"
-
-[[files]]
-file = "config/rocketnautics-server.toml"
-hash = "74c9ca512e1eb09198a445746ee7f4a1fe8aef8ddf132c5738fed7b33bdbce94"
-
-[[files]]
 file = "config/runiclib.json"
 hash = "d8b59dc047396b66cf2e6a8d2de8bd9c85a0a37b0f569eef520f2a52409aae54"
 
@@ -1397,7 +1397,7 @@ hash = "63ba7034fdf1f45f1b40798d3212f8d838f7c299fbe5795075fbafe1e2265192"
 
 [[files]]
 file = "config/simpleclouds-client.toml"
-hash = "57119cd1aa3c6d3bd524bfcf950a487562c84347f97b285b2dd93e2ba7528fb9"
+hash = "e197b2b4662ddf12cc1a90bf1506dedc3628a89f8b5baf9762e75e8d121fd48e"
 
 [[files]]
 file = "config/simpleclouds-common.toml"
@@ -1460,10 +1460,6 @@ file = "config/sophisticatedcore-common.toml"
 hash = "ec6838adacf33ffdaea96af7721027a339c529b219643855c6f59acc119790f6"
 
 [[files]]
-file = "config/sophisticatedinventoryinteractions-client-1.toml.bak"
-hash = "9fdece2070a8e15c80e7c46ce219307ea9d010db5e6c073b598ffa9c969d6936"
-
-[[files]]
 file = "config/sophisticatedinventoryinteractions-client.toml"
 hash = "8b4b57552427dc5d9adca7f2b70d60d31b97a02dcfc444c76465a334df801f21"
 
@@ -1474,10 +1470,6 @@ hash = "a9768a551ef5fc36098d37c62e368d17a763f735a8297290fe8c0366d416ddd8"
 [[files]]
 file = "config/sophisticatedstorage-client.toml"
 hash = "dc326609de87d4077076e3769f248ac290ad0a4b289666ce37ba1aeea59bfa08"
-
-[[files]]
-file = "config/sophisticatedstorage-common-1.toml.bak"
-hash = "598a20e3ee0ab0a5914e6cfe3f963bf5a58a29218b30ae3af4f91449b8e93181"
 
 [[files]]
 file = "config/sophisticatedstorage-common.toml"
@@ -1497,11 +1489,15 @@ hash = "bc029afc200ba2fba522a27245d65c8e5db0f20cd0eddd5873a316054d962923"
 
 [[files]]
 file = "config/sound_physics_remastered/sound_rates.properties"
-hash = "255d93fba3a4f59b6e121e6ae61d5a513838870cbf4c8384432b574f389bf813"
+hash = "435ea0669e4ca9d9df0fa0931764f1a6caaac082a096c818c4f1ccf55380ed54"
 
 [[files]]
 file = "config/sound_physics_remastered/soundphysics.properties"
 hash = "9573c64dd047712ef1c7ec7f8e2a2b442906f7272eb0c0c73986fc876a3e6235"
+
+[[files]]
+file = "config/spark/activity.json"
+hash = "279754883f21224d7b8fbdee48b112eae934aefd2dcc7559ef322b437d05accb"
 
 [[files]]
 file = "config/spark/config.json"
@@ -1693,15 +1689,11 @@ hash = "a50b4ca77d21ae105e68560c1af694125ea06360374c82e87f4da54b7ecfa51d"
 
 [[files]]
 file = "config/vanillabackport-client.toml"
-hash = "4a259da07395109f6e8f85ce26551f3b2d514cbdeda3a9bb8b832a9f211aea88"
+hash = "62dea2f17af243a36733234422b4711ad2e29d3441c7a3a260239e077ea7584f"
 
 [[files]]
 file = "config/vanillabackport-common.toml"
 hash = "55803345412ee5b620495fe941f37ac46f7709d142c61d5cc99a49cf0f711c04"
-
-[[files]]
-file = "config/veggiesdelight-common.toml"
-hash = "564a3ea9022d5d537ed51a3dbad56a5772ff4a5f90b90f2d3d920383b801d691"
 
 [[files]]
 file = "config/visuality/config.toml"

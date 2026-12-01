@@ -228,7 +228,7 @@ _version = 5
 		# CHAT 
 		# LOG 
 		# DISABLED
-		showGenerationProgress = "OVERLAY"
+		showGenerationProgress = "DISABLED"
 		#
 		# If the SURFACE_THEN_CHUNKS generator plan is 
 		# in use, this percentage can be defined to reduce how far the 
@@ -278,7 +278,7 @@ _version = 5
 		# but may cause server/simulation lag. 
 		# Note: unlike other modes this option DOES save generated chunks to 
 		# Minecraft's region files.
-		chunkGeneratorMode = "INTERNAL_SERVER"
+		chunkGeneratorMode = "FEATURES"
 		#
 		# Defines how LODs will be generated 
 		# outside the vanilla render distance. 
@@ -310,7 +310,7 @@ _version = 5
 		# 
 		# DISABLED 
 		# No distant terrain will be generated.
-		generatorPlan = "DISABLED"
+		generatorPlan = "SURFACE_THEN_CHUNKS"
 		#
 		# If true and the player/camera is moving quickly 
 		# Distant Horizons will pause world gen to improve loading speed 
@@ -733,7 +733,7 @@ _version = 5
 				#
 				# If true non terrain objects will be rendered by DH. 
 				# i.e. beacon beams and clouds.
-				enableGenericRendering = true
+				enableGenericRendering = false
 				#
 				# False = DH will render a single layer of clouds, like vanilla Minecraft. 
 				# True = DH will render 3 layers of clouds at different heights.

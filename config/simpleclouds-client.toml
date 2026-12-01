@@ -154,7 +154,7 @@ showVivecraftNotice = true
 [distant_horizons]
 	#Toggles shadows that appear on distant terrain.
 	#Default: true
-	distantShadows = true
+	distantShadows = false
 	#Specifies the distance shadows can render.
 	#Default: 5000
 	# Default: 5000

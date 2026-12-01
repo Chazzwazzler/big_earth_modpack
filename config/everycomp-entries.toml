@@ -1,15 +1,3 @@
-		[types.cake.dungeonsdelight]
-			monster_cake = true
-
-		[types.cake.veggiesdelight]
-			carrot_cake = true
-
-		[types.lantern.dungeonsdelight]
-			living_lantern = true
-
-		[types.lantern.supplementaries]
-			redstone_lantern = true
-
 		[types.wood_type.createdieselgenerators]
 			chip_wood = true
 

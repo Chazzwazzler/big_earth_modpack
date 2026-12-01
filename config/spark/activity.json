@@ -1,0 +1,15 @@
+[
+  {
+    "user": {
+      "type": "player",
+      "name": "chazzwazzler",
+      "uniqueId": "c2cf974c-b40c-422e-9bd1-ded2ae821f0b"
+    },
+    "time": 1795950087780,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/ZBc5WXNgud"
+    }
+  }
+]
