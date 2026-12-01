@@ -1013,18 +1013,6 @@ file = "config/inline/client-config.toml"
 hash = "270478924d8bc8bfb4aa2e6a2036682fc4b3e66caafd46da821ca812d84afa88"
 
 [[files]]
-file = "config/iris-excluded.json"
-hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
-
-[[files]]
-file = "config/iris.properties"
-hash = "c5d55692e9263bbc5f9e9e372e7b85824d4f9042d40ae7fedd8f8149d0fa1fad"
-
-[[files]]
-file = "config/irisflw-client.toml"
-hash = "b4bef9c640b01cebf7d8c1883b612d4b56b624df7438e2d718773a8321030de0"
-
-[[files]]
 file = "config/item_obliterator.json5"
 hash = "554edb2ce54ce7f21ebede3d968d04551fc64fe1d4de5bdc30876dd5ebdf96b6"
 
@@ -1689,11 +1677,11 @@ hash = "a50b4ca77d21ae105e68560c1af694125ea06360374c82e87f4da54b7ecfa51d"
 
 [[files]]
 file = "config/vanillabackport-client.toml"
-hash = "62dea2f17af243a36733234422b4711ad2e29d3441c7a3a260239e077ea7584f"
+hash = "1de5a74ee19168d647c263d868b7adb76b19d70aaaf31ca1491d955ef484bccb"
 
 [[files]]
 file = "config/vanillabackport-common.toml"
-hash = "55803345412ee5b620495fe941f37ac46f7709d142c61d5cc99a49cf0f711c04"
+hash = "4f6e5c9af3d765b96b3b358080e8b2b9123167807aae029ea5059f0364d23b2a"
 
 [[files]]
 file = "config/visuality/config.toml"
@@ -2309,6 +2297,11 @@ hash = "11ca3d8b159ebf2104a51465ccb8ae7b82371879dbe7cf0c9ad7a76663ec5e84"
 metafile = true
 
 [[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
+metafile = true
+
+[[files]]
 file = "mods/inline.pw.toml"
 hash = "5592a8c0d97106286f29cf1c67a5b8979265a7b22fc3ccefd4f7ff8bc2b77ddc"
 metafile = true
@@ -2595,7 +2588,7 @@ metafile = true
 
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
-hash = "f682a1c9fe8d81c43d3c974746b3634ab20d87cf16146dd06cfb8b3bd567adae"
+hash = "5436ac58906c5eb870d3b75fb79b36d6a79ba55e32bb6ee3f198fe6d519b8b86"
 metafile = true
 
 [[files]]
@@ -2680,7 +2673,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "e6821991cf8e447f25b405812ab12ae78a6ff1223d3af2cca90826f1b6a8bdaa"
+hash = "2a001cdb3d5ac4970d422914083c27380eba8ebd40dfd435754fe6566ba78beb"
 metafile = true
 
 [[files]]

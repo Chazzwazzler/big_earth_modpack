@@ -46,7 +46,7 @@
 
 ["Mounts of Mayhem"]
 	#toggles the modern Zombie Horse texture
-	has_zombie_horse_retexture = true
+	has_zombie_horse_retexture = false
 
 ["Wilderness Bound"]
 	#enable modern hay bale texture that is aligned with the straw bed

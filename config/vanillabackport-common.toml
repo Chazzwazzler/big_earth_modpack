@@ -51,7 +51,7 @@
 	#allow Cactus Flowers to generate
 	cactus_flowers = true
 	#allow Chicken, Cow, and Pig variants to spawn
-	farm_animal_variants = true
+	farm_animal_variants = false
 	#allow wolves to have sound variants
 	wolf_sound_variants = true
 	#allow Camels to spawn naturally
