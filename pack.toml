@@ -1,12 +1,12 @@
 name = "Big Earth"
 author = "Gubby"
-version = "50"
+version = "51"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "d2626b6545affb3abc286cc2cabfa217238cdfb3746e39e7335b6eee3aeba218"
+hash = "e56f0aef62c0ffa2517ed8a678ff7e7efe21cedab7248916fcc6aace7d49c2d2"
 
 [versions]
 minecraft = "1.21.1"
