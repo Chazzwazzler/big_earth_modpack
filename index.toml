@@ -2350,8 +2350,8 @@ hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
 metafile = true
 
 [[files]]
-file = "mods/immersive-portals-aeronautics.pw.toml"
-hash = "c7bed8f7293c497ed1e5376c9a721972434f718929535dd54f034305032d67ff"
+file = "mods/immersive-portals-neoforge.pw.toml"
+hash = "ac0f4ecde3f081c4b951981b3d2ea8c08b49e61399b13a91e23d84c59306cac1"
 metafile = true
 
 [[files]]
