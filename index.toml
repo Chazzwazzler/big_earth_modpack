@@ -2010,11 +2010,6 @@ hash = "19005d189b90d95b5b981784480f1a39bf24022535f71b9afd7175e17216a038"
 metafile = true
 
 [[files]]
-file = "mods/create-aeroportals.pw.toml"
-hash = "1fef02ebdc90977253270e4a82cbc70853c6622201769fa1af38a415ce6e0c60"
-metafile = true
-
-[[files]]
 file = "mods/create-aeroworks.pw.toml"
 hash = "210419599e24212d879f58d0b3bacb74dec6d64703f49f1c547440bf7705e942"
 metafile = true
