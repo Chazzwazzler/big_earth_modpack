@@ -6,7 +6,7 @@ hash = "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
 
 [[files]]
 file = "build.txt"
-hash = "4c82a221b575ce7fe118b2e8cdf0764bf4ef570a3017e80b6d3438af9095f376"
+hash = "2a57042a43991d2ca310938e6802d7283954e38c825a548c4bee89c45238b43b"
 
 [[files]]
 file = "config/DistantHorizons.toml"
