@@ -1885,11 +1885,6 @@ hash = "03084ff4f74cedc1b8ac6c85a98842f75956fb4fa811d285d8ca7caa8d54da5d"
 metafile = true
 
 [[files]]
-file = "mods/better-simple-clouds.pw.toml"
-hash = "30372b4e976bdcdb4bb84110a8e2a74cbea3af4755180f1d9b91f2bd15042817"
-metafile = true
-
-[[files]]
 file = "mods/betterdays.pw.toml"
 hash = "f567df6f58cbb28cd6e28dfa72dde29ed8c787afc6e4694c797b0896fa07c8f6"
 metafile = true
@@ -2350,18 +2345,13 @@ hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
 metafile = true
 
 [[files]]
-file = "mods/immersive-portals-make-it-compatible.pw.toml"
-hash = "b6c000c7f54d76af90fd3a4d0d7c41e3df1b60da23cec3a165355eb65f298d0c"
-metafile = true
-
-[[files]]
-file = "mods/immersive-portals-neoforge.pw.toml"
-hash = "ac0f4ecde3f081c4b951981b3d2ea8c08b49e61399b13a91e23d84c59306cac1"
-metafile = true
-
-[[files]]
 file = "mods/inline.pw.toml"
 hash = "5592a8c0d97106286f29cf1c67a5b8979265a7b22fc3ccefd4f7ff8bc2b77ddc"
+metafile = true
+
+[[files]]
+file = "mods/ip-sable.pw.toml"
+hash = "0d8d43552e01c2458e84265a0f39a159da4d0733c1fa182c24654fc74e737f5a"
 metafile = true
 
 [[files]]
@@ -2700,11 +2690,6 @@ hash = "d83497f150d4938933f135fe1b79fd34bae71b2c4e9698c41b8177537d1cef3f"
 metafile = true
 
 [[files]]
-file = "mods/sable-make-it-compatible.pw.toml"
-hash = "cf75dbf7f491b9a28dac2a1f19050c4671a902ebf594746afc43388bf570372e"
-metafile = true
-
-[[files]]
 file = "mods/sable-power-loader-compat.pw.toml"
 hash = "ff6242a2e4c23e2978ebb2293b9cc94b8c999a190b8b44dbdce40f485ed5d4e1"
 metafile = true
@@ -2732,11 +2717,6 @@ metafile = true
 [[files]]
 file = "mods/shatterbyte-lib.pw.toml"
 hash = "3a181c58191972f82c8d5b4f364d206da330acccc0fc4d3a4706d791e3cff7b1"
-metafile = true
-
-[[files]]
-file = "mods/simple-clouds.pw.toml"
-hash = "e312f9b01407aadff6d7a3b52d68e9d38f048e376cc6ceeb4789eaa6b1ad94cb"
 metafile = true
 
 [[files]]
