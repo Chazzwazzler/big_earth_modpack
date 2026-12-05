@@ -2350,6 +2350,11 @@ hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
 metafile = true
 
 [[files]]
+file = "mods/immersive-portals-make-it-compatible.pw.toml"
+hash = "b6c000c7f54d76af90fd3a4d0d7c41e3df1b60da23cec3a165355eb65f298d0c"
+metafile = true
+
+[[files]]
 file = "mods/inline.pw.toml"
 hash = "5592a8c0d97106286f29cf1c67a5b8979265a7b22fc3ccefd4f7ff8bc2b77ddc"
 metafile = true
@@ -2687,6 +2692,11 @@ metafile = true
 [[files]]
 file = "mods/sable-cool-rain.pw.toml"
 hash = "d83497f150d4938933f135fe1b79fd34bae71b2c4e9698c41b8177537d1cef3f"
+metafile = true
+
+[[files]]
+file = "mods/sable-make-it-compatible.pw.toml"
+hash = "cf75dbf7f491b9a28dac2a1f19050c4671a902ebf594746afc43388bf570372e"
 metafile = true
 
 [[files]]

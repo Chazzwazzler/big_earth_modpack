@@ -1,0 +1,13 @@
+name = "Sable - Make it compatible"
+filename = "make-it-compatible-sable-neoforge-1.21.1-1.4.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6509e063a096fc452cbac8c37f9a93c7563f5404"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9837697
+project-id = 1606907
