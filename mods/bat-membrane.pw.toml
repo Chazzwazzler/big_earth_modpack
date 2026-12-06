@@ -1,13 +1,13 @@
 name = "No Phantoms"
-filename = "bat-membrane-v.3.0.0.jar"
+filename = "bat-membrane-v4.0.0+mc1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/vz3NiXrd/versions/4dPyaNRb/bat-membrane-v.3.0.0.jar"
+url = "https://cdn.modrinth.com/data/vz3NiXrd/versions/UK5JzhS6/bat-membrane-v4.0.0%2Bmc1.21.1.jar"
 hash-format = "sha512"
-hash = "5b6773763f29ad8ebcef886e3a818ee519fd564a13812246b00089d57d3364ffc8770ecca55a8a0fd1e5b0883e18cb059fdae8000bf66490e2934010d7fbb7b8"
+hash = "59c230fa160a2e57d90c58e1ec099a3b2d68eb3a2acd9561b7d0d7e03b1a31c2dbd756aa59d78231089a3beebd74959b72adc85d55cb46298ec8a9673d84a1c7"
 
 [update]
 [update.modrinth]
 mod-id = "vz3NiXrd"
-version = "4dPyaNRb"
+version = "UK5JzhS6"
