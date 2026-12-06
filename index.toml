@@ -45,18 +45,6 @@ file = "config/aeronautics-server.toml"
 hash = "733a50c4a935c18257572c88cf0df06e85978671930984248d4dac1ffdfb6b19"
 
 [[files]]
-file = "config/aeroportals-server.toml"
-hash = "4a8e2a906dda5791fa7fe7ec9f983ca67c5c6d9a31d8cc9479815976b1ff8336"
-
-[[files]]
-file = "config/aeroworks-client.toml"
-hash = "df9b02b4d3c74f9ea6ea89003b160e4fe9585574ff8d51fff59020e61713b72f"
-
-[[files]]
-file = "config/aeroworks-common.toml"
-hash = "9793245f332dcc8b700f16d297d5c7b17923b13e74e0070e032719268daf3243"
-
-[[files]]
 file = "config/alltheleaks.json"
 hash = "2437057bda7e53d91e7a8c400da308a8d848fbdcc80ed845a9c8dbdabd071482"
 
@@ -91,10 +79,6 @@ hash = "b25b53da97db06682470b8ee8e08f13e622beec2d45a93a8c89ec40bf69ae351"
 [[files]]
 file = "config/appleskin-client.toml"
 hash = "6a3624ed584e6d2c4323957c3ca3d17bf2c01c7bbb73b9ee487378ff69d88aba"
-
-[[files]]
-file = "config/aquaculture-common.toml"
-hash = "d1612983c820e2b48163ade6b618eed62b4910c35edd820aaac6128ab412e841"
 
 [[files]]
 file = "config/attributefix/caelus/fall_flying.json"
@@ -525,10 +509,6 @@ file = "config/create-server.toml"
 hash = "b0fd87e65b3ee9bb64c4aab722d4ebd18854c99e6535cf68a4d89d1274dac7f6"
 
 [[files]]
-file = "config/create-stuff-additions.toml"
-hash = "d6cb54312eaf10821b8fdbd0d07cb1f5bcce1c5fa26482495e3ca116e52718c1"
-
-[[files]]
 file = "config/create_central_kitchen-client.toml"
 hash = "cd23ac4f2ce6a45b649d26077484476f18854d28bae7749d132dfc7d1139ca8d"
 
@@ -815,14 +795,6 @@ hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 [[files]]
 file = "config/drippyloadingscreen/options.txt"
 hash = "8d0edcad69219e217683bde3437b11318db348c7cce676c7c67de99b58f0ccd5"
-
-[[files]]
-file = "config/dungeonsdelight-client-config.toml"
-hash = "219c9c9af0d32132ee6b0e0391a9357817c3a1dff7fcc7bd4f69a1ecccd373fc"
-
-[[files]]
-file = "config/dungeonsdelight-config.toml"
-hash = "f5c6d92ce720dbc7216163cdd79af777ae7292a63b5aa37e5fd8a5608b181794"
 
 [[files]]
 file = "config/dynamic_fps.json"
@@ -1412,14 +1384,6 @@ file = "config/simulated-server.toml"
 hash = "74ceaca226933e2471df76e5f6a8b1d0e2e339754419fd7c0c8f37fb3b90d243"
 
 [[files]]
-file = "config/sliceanddice-client.toml"
-hash = "765cd3bbbdd6ac865481befc841cf5a494412927d91857eb7561b213aad424d2"
-
-[[files]]
-file = "config/sliceanddice-common.toml"
-hash = "2243b6025389c25e688c28231f4a68342da76f14d1d2da9e601c275203d6708f"
-
-[[files]]
 file = "config/smoothchunk.json"
 hash = "79e541346259e3db5e3fbf617e6ef11396f50b930be3f9670c0b82727cf19121"
 
@@ -1438,42 +1402,6 @@ hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
 [[files]]
 file = "config/sodium-options.json"
 hash = "4056d1df6ceaf99ce534f5f61bf978bc2f6d62381deed617cf361e180e1f1ca4"
-
-[[files]]
-file = "config/sophisticatedbackpacks-common.toml"
-hash = "0558192a2375667743fe0548e9e6f34f36d266a999389c8b5bb93cd8ca5b3740"
-
-[[files]]
-file = "config/sophisticatedbackpacks-server.toml"
-hash = "e769d4d3c43fed03d90f612a353d27971e942a81f9b999a6192c84a53bbe87ed"
-
-[[files]]
-file = "config/sophisticatedcore-client.toml"
-hash = "467c9ffc84322873121a2e109258245030ec4d0608b7181a739681ce685a63c9"
-
-[[files]]
-file = "config/sophisticatedcore-common.toml"
-hash = "ec6838adacf33ffdaea96af7721027a339c529b219643855c6f59acc119790f6"
-
-[[files]]
-file = "config/sophisticatedinventoryinteractions-client.toml"
-hash = "8b4b57552427dc5d9adca7f2b70d60d31b97a02dcfc444c76465a334df801f21"
-
-[[files]]
-file = "config/sophisticatedinventoryinteractions-common.toml"
-hash = "a9768a551ef5fc36098d37c62e368d17a763f735a8297290fe8c0366d416ddd8"
-
-[[files]]
-file = "config/sophisticatedstorage-client.toml"
-hash = "dc326609de87d4077076e3769f248ac290ad0a4b289666ce37ba1aeea59bfa08"
-
-[[files]]
-file = "config/sophisticatedstorage-common.toml"
-hash = "8df2f88d3cfab410e346ca6109d701fa38df0d5ccbcb5ca63287c291652cff2e"
-
-[[files]]
-file = "config/sophisticatedstorage-server.toml"
-hash = "623743ac589441d95c10ab5c7c2f33a17d69083790f3b71d6f936974704a93d9"
 
 [[files]]
 file = "config/sound_physics_remastered/occlusion.properties"
@@ -1646,10 +1574,6 @@ hash = "fe4ca0974aca38b27c94e3f1dc092f1688b54f27d9eaa728d61c6ccae4ca1313"
 [[files]]
 file = "config/trade_cycling-client.toml"
 hash = "e726057fef1900ca57dd93128503c7cf735c707323450ebe1fd2fe40f749c7b2"
-
-[[files]]
-file = "config/trading_floor-server.toml"
-hash = "405ee8a88c2a978437ab44289b9ed7205e81daf04f5bfb989052fbed12b0e30d"
 
 [[files]]
 file = "config/transition.json"
@@ -1830,16 +1754,6 @@ hash = "716d930feff599bf9ce732e05979fbae8025dc8a3c13ccf4f1cb207a70883bc6"
 metafile = true
 
 [[files]]
-file = "mods/aquaculture-delight.pw.toml"
-hash = "aa3a2b60567657cf093c5ec9d384df99c8ba94f7907305c18d8f50c784957a90"
-metafile = true
-
-[[files]]
-file = "mods/aquaculture.pw.toml"
-hash = "6796a0cc60150693f70ffb1e27ea5e33115b369872c39dad6178cd3a79f99b29"
-metafile = true
-
-[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "21347d7f9c96cebacb7238dbef2670e2906a11572606016c8184e9485947dacc"
 metafile = true
@@ -1872,11 +1786,6 @@ metafile = true
 [[files]]
 file = "mods/bat-membrane.pw.toml"
 hash = "80649c43a7265431e419c302c3c92cb4e37b2ec07bac77a05957cc69d21d6ef4"
-metafile = true
-
-[[files]]
-file = "mods/bellsandwhistles.pw.toml"
-hash = "e1f4a53e3e52b534add5dd018597fefd345d9bd6350b9c46ef0ec281fc62af8e"
 metafile = true
 
 [[files]]
@@ -2005,11 +1914,6 @@ hash = "19005d189b90d95b5b981784480f1a39bf24022535f71b9afd7175e17216a038"
 metafile = true
 
 [[files]]
-file = "mods/create-aeroworks.pw.toml"
-hash = "210419599e24212d879f58d0b3bacb74dec6d64703f49f1c547440bf7705e942"
-metafile = true
-
-[[files]]
 file = "mods/create-bits-n-bobs.pw.toml"
 hash = "2aa588c0760e81c40fae4df29e14643ddb19d40474bf177206a8f687e70b953e"
 metafile = true
@@ -2022,11 +1926,6 @@ metafile = true
 [[files]]
 file = "mods/create-connected.pw.toml"
 hash = "9a8d8543f796a15a67f2e03acb9395cda6eadfe6d6a69a0e5cf479c60b3245ff"
-metafile = true
-
-[[files]]
-file = "mods/create-deco.pw.toml"
-hash = "67a405e6307f900d168deaa954a4309c3b44a6025e4efd7b8e774b6f9d3a69cd"
 metafile = true
 
 [[files]]
@@ -2055,16 +1954,6 @@ hash = "5f76bdf0fe120e62cc3ae298e911727fa45c70dd191fd9c2b213029c7601576c"
 metafile = true
 
 [[files]]
-file = "mods/create-framed.pw.toml"
-hash = "db683b65dc15a03dd6de2d34d5dc6ad0e3490744ced513a8cc584784ee9d3d8b"
-metafile = true
-
-[[files]]
-file = "mods/create-liquid-fuel.pw.toml"
-hash = "69fc8e5bb97d5ed685c2344572caa78498beb58cda9ab4735076426f0b555ea5"
-metafile = true
-
-[[files]]
 file = "mods/create-pattern-schematics.pw.toml"
 hash = "faddfa6807d11014c93bbfd8e543e8843e6d44e53f70d54e0b7e3e95766d2021"
 metafile = true
@@ -2075,18 +1964,8 @@ hash = "d1a7402cc94a8a857d380f68bb9a19d8981a2b3223068a53d9054e97232f4167"
 metafile = true
 
 [[files]]
-file = "mods/create-prismatic-shine.pw.toml"
-hash = "cbc7ea97d76516a5005a86388c65aaf36ff1e0558272c2e09a9533d3a4d5e82f"
-metafile = true
-
-[[files]]
 file = "mods/create-propulsion-simulated.pw.toml"
 hash = "50276a346ef873e29358c451a9d5cfc966c25b10ec8d9a39795c597aa5007549"
-metafile = true
-
-[[files]]
-file = "mods/create-shuffle-filter.pw.toml"
-hash = "2d2083fc8d2149da8c43947c9577f69dcd0d05abbddf7347e33e7bca3ca94e64"
 metafile = true
 
 [[files]]
@@ -2095,28 +1974,8 @@ hash = "14eb7272af04fb3d4a3a5cd93455e245a40e438c9e7fb1b762c8bfda6d8b5576"
 metafile = true
 
 [[files]]
-file = "mods/create-steam-n-rails-1.21.1.pw.toml"
-hash = "80332cead695f1e3c27e99133a48709767d1106f836792bb2fc4d594b88f1a68"
-metafile = true
-
-[[files]]
 file = "mods/create-stones.pw.toml"
 hash = "5e27d23ab07532da7bb1d9e19ce94fc1f8dad1924b61f980306d3822aeb7cd9c"
-metafile = true
-
-[[files]]
-file = "mods/create-stuff-additions.pw.toml"
-hash = "2244c6c580c41f432e02bc82a6f78af0b1777de42400d1e5b702208376c56c6f"
-metafile = true
-
-[[files]]
-file = "mods/create-stuff-n-additions-x-sable-aeronautics-compat.pw.toml"
-hash = "f14ab00e7678ba29914b0d1a45a9e200ced324886dc41f2a3f1001a7a80ae67d"
-metafile = true
-
-[[files]]
-file = "mods/create-trading-floor.pw.toml"
-hash = "dd46758c8eb82deb6dcd56a9879dc5e583ff812245ebb357fd79053a60c58871"
 metafile = true
 
 [[files]]
@@ -2245,11 +2104,6 @@ hash = "b9244dca740d333c22f3425991fdd2fd40d3ae12384079a40a6fb7d4bca18a18"
 metafile = true
 
 [[files]]
-file = "mods/dungeons_delight.pw.toml"
-hash = "1e66f33eb30a1dc5530b2f25391bdcae4aba9d0f9d5e42e187cfe81221fcee91"
-metafile = true
-
-[[files]]
 file = "mods/dynamic-fps.pw.toml"
 hash = "ae6fd52d8bdcbeca5bbe6db840f22f92c1928fe0fda22017b19612b9b00a245a"
 metafile = true
@@ -2302,11 +2156,6 @@ metafile = true
 [[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "97347efd9e808841d72fe3599da8a11add8422e97f89ae1c85cdfc0acfa18f96"
-metafile = true
-
-[[files]]
-file = "mods/farmers-knives.pw.toml"
-hash = "59fd6c384d7b84bc8ddf53738034acf1d1fe33ee855521d0dec1af9f6b855aa0"
 metafile = true
 
 [[files]]
@@ -2720,11 +2569,6 @@ hash = "6f9502735fcac7a35468358e2aa0fd9333b12df885db3325c472d298ce315a72"
 metafile = true
 
 [[files]]
-file = "mods/slice-and-dice.pw.toml"
-hash = "3c24accda8011a6a5e04c49c40e39617bb04ab3a549d8f2e8180d3246fddac39"
-metafile = true
-
-[[files]]
 file = "mods/smooth-gui.pw.toml"
 hash = "a7833de7b4a3991b68bf58332b51dcab33ddd63a46e424680f2cf12d07b073fb"
 metafile = true
@@ -2732,41 +2576,6 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "fd7473a15dd771e7a7f53159840799afffc62dda2abc4ee95d7ee0cbeac569b2"
-metafile = true
-
-[[files]]
-file = "mods/sophisticated-backpacks-create-integration.pw.toml"
-hash = "62763719713397981d04896274e48579e8d425d23bf2f1999184072aea53e193"
-metafile = true
-
-[[files]]
-file = "mods/sophisticated-backpacks.pw.toml"
-hash = "8062a4b543571ca0ea341ca25b8e65da3ee447a125316ba8398e9539d41f578e"
-metafile = true
-
-[[files]]
-file = "mods/sophisticated-core.pw.toml"
-hash = "c3f830995508e4d3c6603c8a2eebe65c1578f5fa8b70856f7b6f436a8b68bb3a"
-metafile = true
-
-[[files]]
-file = "mods/sophisticated-inventory-interactions.pw.toml"
-hash = "b3b9f5f9165c327cbfd9f360be322493e37bf1a4daa7a8d5b1870d78820aafef"
-metafile = true
-
-[[files]]
-file = "mods/sophisticated-storage-create-integration.pw.toml"
-hash = "0b7ff223c529e66cac356205e6b389e0abe81c8da19ac7ebca0959b8fa3c389a"
-metafile = true
-
-[[files]]
-file = "mods/sophisticated-storage-in-motion.pw.toml"
-hash = "b167500c4bd7c1a1c517a5be2b5452ed19270a5d4ae2dd75ab3d7cb648b1988b"
-metafile = true
-
-[[files]]
-file = "mods/sophisticated-storage.pw.toml"
-hash = "9c6bae172957853bb0dbb94e45ddb1012f1571fe03581bce91bbdf6631414c19"
 metafile = true
 
 [[files]]
@@ -2832,6 +2641,11 @@ metafile = true
 [[files]]
 file = "mods/trade-cycling.pw.toml"
 hash = "b2dcebb6846f2835104715e6baf93a54fb6e606f2731b2fbfa35c3dd22c01874"
+metafile = true
+
+[[files]]
+file = "mods/travelersbackpack.pw.toml"
+hash = "d1c08f9a86df0ee0b34639a7be62620834df6a13e216ef6f49b64e7ea5433d9c"
 metafile = true
 
 [[files]]
