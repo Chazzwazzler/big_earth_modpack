@@ -1621,11 +1621,6 @@ hash = "4329c0aad3406ee89e5be7e1bc846251b8a99d131308bd2c4a7ff300e6858b8c"
 metafile = true
 
 [[files]]
-file = "mods/advancements-reloaded.pw.toml"
-hash = "35709fe6effd2ae0200f21b662448cb602872ea8af8858d2f3b2826df114d75a"
-metafile = true
-
-[[files]]
 file = "mods/alltheleaks.pw.toml"
 hash = "086cb09b402389a49e01f984e1898dd688b490fba4c42fef9ca274b5dc5f648a"
 metafile = true
@@ -1688,6 +1683,11 @@ metafile = true
 [[files]]
 file = "mods/better-advanced-tooltips.pw.toml"
 hash = "03084ff4f74cedc1b8ac6c85a98842f75956fb4fa811d285d8ca7caa8d54da5d"
+metafile = true
+
+[[files]]
+file = "mods/better-advancements.pw.toml"
+hash = "93c4acd165a291c6d1e69c27b05b2747afc926b38a414712263fbc95f42da323"
 metafile = true
 
 [[files]]
@@ -1937,7 +1937,7 @@ metafile = true
 
 [[files]]
 file = "mods/drippy-loading-screen.pw.toml"
-hash = "d89b50af502aab4416e07fa8f92433a18fac11285fe1c39ebccea610dbfdd1e7"
+hash = "5b0e9216eec9e85d82fdf796629c41f74596ddd6ab94bf0296c7a53a73d761da"
 metafile = true
 
 [[files]]
@@ -2032,12 +2032,12 @@ metafile = true
 
 [[files]]
 file = "mods/every-compat.pw.toml"
-hash = "31883083979e7bb9439af3bf036ceefafd6c22ed3d98881dada573f7cdde9c98"
+hash = "99857db04ebd4c6fedbff4dede7032163f15ecd355699b3a496018e87bb967c5"
 metafile = true
 
 [[files]]
 file = "mods/fancymenu.pw.toml"
-hash = "72f26d326ead793f8728f957a7b9976e59a66c4feb26feb6367d822ac50b3670"
+hash = "5b33f133558b601c773c701ee1d2f8b085ddfa63a95a6cb9f272cdf03956e1ac"
 metafile = true
 
 [[files]]
@@ -2152,7 +2152,7 @@ metafile = true
 
 [[files]]
 file = "mods/lambdynamiclights.pw.toml"
-hash = "ebf0dae777cc19c354a662dc8144009dff7269b2d05624b4591fcb7de56fc14e"
+hash = "87761c7546a40d43764d7a53253267530b3be88ddc248006e173de1311e26b03"
 metafile = true
 
 [[files]]
@@ -2227,7 +2227,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "4023d2b03e2aa543ea666bfdb12fbaa81d921ce1098f12313fcb7a0b15362acd"
+hash = "bb5f6ca342d78b5ca5a1c1fd0d31f0be6af40c0a9355fd5a75ee275c4b93e1c8"
 metafile = true
 
 [[files]]
@@ -2252,12 +2252,12 @@ metafile = true
 
 [[files]]
 file = "mods/neomantle.pw.toml"
-hash = "e3cfb5b61d2b9053606901b4c0f9c3143a9dae486bc5b8aa3b84056b37c30b5f"
+hash = "37f4c6e163e03cfb62b4cf783f308484bddbbf57a41401b9097b0676b05fea42"
 metafile = true
 
 [[files]]
 file = "mods/neotinkers.pw.toml"
-hash = "18121ea6e50a256e0221a6176daa730d272fc875b5ee0544ea8b168ae23ea9c7"
+hash = "9df2bf85146d3c673f4a1198b1441bde9f236672bad50dcc5aeab33a89c5dc84"
 metafile = true
 
 [[files]]
@@ -2287,7 +2287,7 @@ metafile = true
 
 [[files]]
 file = "mods/notenoughrecipebook.pw.toml"
-hash = "79c3af7dc622ba501f8bd3a1a5ea7d582c62f85edc16c6365cf09ea70e244a28"
+hash = "b42d5025e0e69bf4f4acfb05f2b38bcf0056cd46ce8e2dda8daed348a1a97e06"
 metafile = true
 
 [[files]]
@@ -2482,7 +2482,7 @@ metafile = true
 
 [[files]]
 file = "mods/structure-essentials-forge-fabric.pw.toml"
-hash = "7eef3e77e4800e7d58cf79919e67b7f4ed10db8ed66e54aca64340657639168e"
+hash = "83efb8e1faff655a1dc5db68924249da62d0159ec89d1e6759102312a6919d5a"
 metafile = true
 
 [[files]]
@@ -2502,7 +2502,7 @@ metafile = true
 
 [[files]]
 file = "mods/supermartijn642s-core-lib.pw.toml"
-hash = "2c858567ef7b8f1f9cb8cb33917571d8027bc83b42e83ae38623a8f3af718e5f"
+hash = "93a4de9315a4bd5f342b66269db83901a24be69371c0a745bb9234726113cb3f"
 metafile = true
 
 [[files]]
