@@ -2126,6 +2126,11 @@ hash = "4e3a3ce9770420b52c3a5d6d2d119e558db945319023c4f0432bf17a8b8ab210"
 metafile = true
 
 [[files]]
+file = "mods/kiwi.pw.toml"
+hash = "2dd4bc415aeb9298b8ac5561f5de0704780947d0aa4fb5fc18ef0fa31ba5c678"
+metafile = true
+
+[[files]]
 file = "mods/konkrete.pw.toml"
 hash = "054a1887da4f14b791910660a2a7a2035ac1382461b881a65fe07b224c03735f"
 metafile = true
