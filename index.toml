@@ -6,7 +6,7 @@ hash = "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
 
 [[files]]
 file = "build.txt"
-hash = "606b7d0891b4db74edb21c241c302f298bf6ca4a6158deca6b58c15c950ab5f2"
+hash = "eecd262c3ecab667b61ebb70835f3b181a1d1530d3ebc0ef99a3a8dc3d5b193f"
 
 [[files]]
 file = "config/DistantHorizons.toml"
@@ -407,14 +407,6 @@ hash = "dae026d4419175e0fecdd856ac27adcfead736d6474b76cbbb0654a8d7676929"
 [[files]]
 file = "config/betterdays-common.toml"
 hash = "9ede454326694ca4d572ae7f72fd15a88ae43e7a08610f8ddaf9d18ed3cafece"
-
-[[files]]
-file = "config/bits_n_bobs-common.toml"
-hash = "ef974c139b71fdbc4cc14048f46150ff95e8d9911d32a0f5c5bd0b393742fb80"
-
-[[files]]
-file = "config/bits_n_bobs-server.toml"
-hash = "7cbe159ecaee877701616a6525afcc14ec04d8b114a77306413a3b3be0a4c505"
 
 [[files]]
 file = "config/brewinandchewin-client.toml"
