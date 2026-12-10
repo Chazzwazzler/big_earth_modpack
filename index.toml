@@ -1733,6 +1733,11 @@ hash = "2acaff560bbda5741538528a2967355ec86a8f7564adba0b2316989c66892374"
 metafile = true
 
 [[files]]
+file = "mods/collapsible-groups.pw.toml"
+hash = "ebcaf6e97070471026b7010ed3081099239bf856539782cf7723c37971c28237"
+metafile = true
+
+[[files]]
 file = "mods/companion.pw.toml"
 hash = "62960c4bdf7d3fc4a60b4959360342b7a3af5b7ac054091121b336b8716887ba"
 metafile = true
