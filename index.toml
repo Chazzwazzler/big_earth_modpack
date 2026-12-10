@@ -2224,7 +2224,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "bb5f6ca342d78b5ca5a1c1fd0d31f0be6af40c0a9355fd5a75ee275c4b93e1c8"
+hash = "e76597d2a6e250298c0c377b8541926e12aef59bfe73a6d7b062ee9e5881c798"
 metafile = true
 
 [[files]]
@@ -2254,7 +2254,7 @@ metafile = true
 
 [[files]]
 file = "mods/neotinkers.pw.toml"
-hash = "d3436409e14f809743c0d4dae913c0c32d9063d9b3f585b0d294bfa3f3c35252"
+hash = "b1fc80a11f3095d45e60e63618a5a7b5a67f5b5ab6d5a55eb6790baf3dab71e7"
 metafile = true
 
 [[files]]
@@ -2499,7 +2499,7 @@ metafile = true
 
 [[files]]
 file = "mods/supplementaries.pw.toml"
-hash = "e9f37eb4b771b2eaf99452bfd94c1b202f2a2bc057d41bde404eea02ac76a8c4"
+hash = "0d1fb5a8044680c78b0a316698d6a237a3f60c2b195f4e9eb774c967d8ecef98"
 metafile = true
 
 [[files]]
