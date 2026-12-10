@@ -2049,7 +2049,7 @@ metafile = true
 
 [[files]]
 file = "mods/flerovium.pw.toml"
-hash = "11c3f6b928ad06a3bd294684aa9c7bec509fc1ca336bb279312e2728fa91c6a7"
+hash = "20513e4a2c2606a25599ed98ee7d10147ce1c795449729472cb80d2ba755327d"
 metafile = true
 
 [[files]]
@@ -2359,7 +2359,7 @@ metafile = true
 
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
-hash = "195f7b3fc29f010350348c0a89166fff363880e93cb3a0fa5873ef7fce7b5faf"
+hash = "48a99b61df2a0b57c1cc34cd06a3abcefcb01dad07a8c441c55e05b2e719a849"
 metafile = true
 
 [[files]]
@@ -2439,7 +2439,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "fd7473a15dd771e7a7f53159840799afffc62dda2abc4ee95d7ee0cbeac569b2"
+hash = "6bc897a30555022634678322b8b27e3405005767c6f30175e27520d276ec9c5d"
 metafile = true
 
 [[files]]
