@@ -6,7 +6,7 @@ hash = "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
 
 [[files]]
 file = "build.txt"
-hash = "84b9bb077be0d8a29d0d01ef350d718b77c2ec5f40c3ab90502b1b4b5016c550"
+hash = "461144ccfd56ee3cf0f9a9d80e520c5b872166b23092d5fd838ecbdb46d64dab"
 
 [[files]]
 file = "config/DistantHorizons.toml"
@@ -1597,7 +1597,7 @@ hash = "e161b18fa2dedff25103e164c9f8c564044985ad52be8ca1945bc6b4c340847d"
 
 [[files]]
 file = "kubejs/server_scripts/create_renewability_recipes.js"
-hash = "caeca8ef8648de378014ff6b7d3518ac84e653e5c0459ad29fbf369ec318c673"
+hash = "91cebf8b7e59da80140daf70c0d117cbe3e07e0a752ca0a51176a347f86f4976"
 
 [[files]]
 file = "kubejs/server_scripts/recipe_conflicts.js"
