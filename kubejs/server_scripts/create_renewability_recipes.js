@@ -1,29 +1,8 @@
 ServerEvents.recipes(event => {
-  // event.remove({
-  //   type: 'create:crushing',
-  //   input: 'minecraft:deepslate',
-  //   output: 'minecraft:cobbled_deepslate'
-  // })
-
   const lava = Fluid.of('minecraft:lava', 100)
-
-  event.recipes.createCompacting('create:asurine', ['create:zinc_ingot', 'minecraft:cobblestone', lava])
-  .id('kubejs:create_renewability/asurine')
-
-  event.recipes.createCompacting('create:crimsite', ['minecraft:iron_ingot', 'minecraft:cobblestone', lava])
-  .id('kubejs:create_renewability/crimsite')
-
-  event.recipes.createCompacting('create:ochrum', ['minecraft:gold_ingot', 'minecraft:cobblestone', lava])
-  .id('kubejs:create_renewability/ochrum')
-
-  event.recipes.createCompacting('create:veridium', ['minecraft:copper_ingot', 'create:copper_nugget', 'minecraft:cobblestone', lava])
-  .id('kubejs:create_renewability/veridium')
 
   event.recipes.createCompacting('minecraft:calcite', ['minecraft:bone_meal', 'minecraft:bone_meal', 'minecraft:cobblestone', lava])
   .id('kubejs:create_renewability/calcite')
-
-  event.recipes.createCompacting('create:limestone', ['minecraft:kelp', 'minecraft:kelp', 'minecraft:cobblestone', lava])
-  .id('kubejs:create_renewability/limestone')
 
   event.recipes.createCrushing([
     CreateItem.of('minecraft:gravel', 0.40),
