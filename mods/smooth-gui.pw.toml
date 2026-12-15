@@ -1,13 +1,13 @@
 name = "Smooth Gui"
-filename = "smoothgui-neoforge-2.1.0+mc1.21.jar"
+filename = "smoothgui-neoforge-2.1.1+mc1.21.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/j6yrZogB/versions/CyQaQMXj/smoothgui-neoforge-2.1.0%2Bmc1.21.jar"
+url = "https://cdn.modrinth.com/data/j6yrZogB/versions/9ZU08Cfw/smoothgui-neoforge-2.1.1%2Bmc1.21.jar"
 hash-format = "sha512"
-hash = "16f6341bb4fa65773d889a2d4c72c99878f9f250c3e06c2e3b7c9f06bd38d04cefd768378d456f4c9466f9f047586df54edb3db376ef63fbc3c8d612ba0cb6ce"
+hash = "6ad468bc14961d3f947101051dec01cbc10f2cf64d91647d0339ea26050b8eff89e58374340148c1ddede1ca7a2bd8e51009922ef43ce16814addb4a082c3874"
 
 [update]
 [update.modrinth]
 mod-id = "j6yrZogB"
-version = "CyQaQMXj"
+version = "9ZU08Cfw"
