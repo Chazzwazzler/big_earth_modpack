@@ -1,0 +1,13 @@
+name = "Create Rock Remover (CRR)"
+filename = "st_crr-1.21.1.1-1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a612b1496eeec63435933c594eaeceb69fafdf16"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6306507
+project-id = 1147408

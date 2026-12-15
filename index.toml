@@ -1853,6 +1853,11 @@ hash = "b577c9af1b50462a1a6ac81c41dc31812df51fafeccfe7a60a8fedf5fe302fba"
 metafile = true
 
 [[files]]
+file = "mods/create-rock-remover-crr.pw.toml"
+hash = "821d6ee498af70be1a350f8ad9dabccc0685ed1c672998bc2c5d2d91dca6f33c"
+metafile = true
+
+[[files]]
 file = "mods/create-smart-bounds.pw.toml"
 hash = "14eb7272af04fb3d4a3a5cd93455e245a40e438c9e7fb1b762c8bfda6d8b5576"
 metafile = true
