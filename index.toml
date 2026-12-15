@@ -1998,11 +1998,6 @@ hash = "02da0e08e5e62158b20f6c613562a273d5561d0e55340885049d4d09d701b94e"
 metafile = true
 
 [[files]]
-file = "mods/emf-compat-supplementaries.pw.toml"
-hash = "527ebe16d52b7628cb074b81be394d98c062b0081ff19ea59fa15cb1e0944118"
-metafile = true
-
-[[files]]
 file = "mods/entity-model-features.pw.toml"
 hash = "a2102d055abf9d16de0aac321ff9aada39c76d91007c846552aca16f6c3d05c0"
 metafile = true
