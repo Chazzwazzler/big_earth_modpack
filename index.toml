@@ -1629,7 +1629,7 @@ metafile = true
 
 [[files]]
 file = "mods/ambientsounds.pw.toml"
-hash = "b159116b52fcdcbf28f805f7200e7dab8a66e6e9c8f87c0d0f1cc7cb693aed34"
+hash = "9d8938c6a8b8ef34074b5e9791da1707ae635bc170652d4318fe17d4ae90cac6"
 metafile = true
 
 [[files]]
@@ -1739,7 +1739,7 @@ metafile = true
 
 [[files]]
 file = "mods/collapsible-groups.pw.toml"
-hash = "ebcaf6e97070471026b7010ed3081099239bf856539782cf7723c37971c28237"
+hash = "c8e5acd2e17115b85488b113dc331f4fbe0759a5bb052fe560ca12555b3115e6"
 metafile = true
 
 [[files]]
@@ -1894,7 +1894,7 @@ metafile = true
 
 [[files]]
 file = "mods/creativecore.pw.toml"
-hash = "737c6a9b9c36d8a6fbe38e026b38618dc75b7f256937340fbb64c9ec7f8a8f56"
+hash = "928ff43562ac66871ebfbf2085c2bbd6a81a4c7d80a8a5ce69f3529f3efb6911"
 metafile = true
 
 [[files]]
@@ -2024,7 +2024,7 @@ metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "779e9bfc1649d279c4982068ee4d56c518a835eec4db140b8cb486799b182d3c"
+hash = "689603d8a5186e427efb5a2337f877ba668ced3ca787cda363cfd2284ae559fb"
 metafile = true
 
 [[files]]
@@ -2514,7 +2514,7 @@ metafile = true
 
 [[files]]
 file = "mods/supermartijn642s-core-lib.pw.toml"
-hash = "82f1baf56347ea529f44fecc494d7814be75673e2fe140e27b9bbde7a8181a16"
+hash = "d84887bba620673967c36c1cc0abf8571ca30635ab1d9204cf37e8e513dfb707"
 metafile = true
 
 [[files]]
@@ -2534,7 +2534,7 @@ metafile = true
 
 [[files]]
 file = "mods/travelersbackpack.pw.toml"
-hash = "d1c08f9a86df0ee0b34639a7be62620834df6a13e216ef6f49b64e7ea5433d9c"
+hash = "bb939afff68892f4f61e290e1fb60d1512832980a371d04d116255b6b9a4021c"
 metafile = true
 
 [[files]]
