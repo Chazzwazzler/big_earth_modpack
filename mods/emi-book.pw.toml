@@ -1,0 +1,13 @@
+name = "EMI Book"
+filename = "emibook-neoforge-1.21.1-1.1.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/nGu9f1L6/versions/3U1Ei5to/emibook-neoforge-1.21.1-1.1.1.jar"
+hash-format = "sha512"
+hash = "c4ef6f54c46d74545e7479c7c68e5ff854154fc77ee87e9d42b6d01b78d4518bb024262df48ce4b356e44633310ffca08d8de1285525b8557421d01bfc9b9c08"
+
+[update]
+[update.modrinth]
+mod-id = "nGu9f1L6"
+version = "3U1Ei5to"

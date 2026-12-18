@@ -2013,6 +2013,16 @@ hash = "02da0e08e5e62158b20f6c613562a273d5561d0e55340885049d4d09d701b94e"
 metafile = true
 
 [[files]]
+file = "mods/emi-book.pw.toml"
+hash = "a798dddbeb1fda93da5562d2b95517d67c7cf218a49771b165724afb9185c69c"
+metafile = true
+
+[[files]]
+file = "mods/emi.pw.toml"
+hash = "67bb77eae0b644960be3b1074178ceb5d54facbb42f326981b9d94625238a54a"
+metafile = true
+
+[[files]]
 file = "mods/entity-model-features.pw.toml"
 hash = "a2102d055abf9d16de0aac321ff9aada39c76d91007c846552aca16f6c3d05c0"
 metafile = true
