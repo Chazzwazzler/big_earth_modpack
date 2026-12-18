@@ -2533,6 +2533,11 @@ hash = "d37048f25ea3674136572a1445427b34294345b144ebb7cf90602be2c940661b"
 metafile = true
 
 [[files]]
+file = "mods/tcgubby.pw.toml"
+hash = "05102c3150213ea9a582c0514da2d51a0a44cda8645eb67ea3a1b26f8b275ac1"
+metafile = true
+
+[[files]]
 file = "mods/towns-and-towers.pw.toml"
 hash = "a9afe82b3d1b4975dd9f8b3272898450aeb29365678b3779059977301f88c101"
 metafile = true
