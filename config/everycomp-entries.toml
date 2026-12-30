@@ -1,20 +1,14 @@
-		[types.wood_type.createdieselgenerators]
-			chip_wood = true
-
-		[types.wood_type.dungeonsdelight]
-			wormwood = true
-
 		[types.wood_type.hexcasting]
 			edified = true
 
 		[types.wood_type.minecraft]
-			pale_oak = true
-			poplar = true
+			pale_oak = false
+			poplar = false
 
 		[types.wood_type.quark]
-			azalea = true
-			ancient = true
-			blossom = true
+			azalea = false
+			ancient = false
+			blossom = false
 
 		[types.wood_type.tconstruct]
 			greenheart = true
@@ -28,18 +22,18 @@
 			citrine_edified = true
 
 		[types.leaves_type.minecraft]
-			pale_oak = true
-			red_poplar = true
-			orange_poplar = true
-			yellow_poplar = true
+			pale_oak = false
+			red_poplar = false
+			orange_poplar = false
+			yellow_poplar = false
 
 		[types.leaves_type.quark]
-			ancient = true
-			blue_blossom = true
-			lavender_blossom = true
-			orange_blossom = true
-			yellow_blossom = true
-			red_blossom = true
+			ancient = false
+			blue_blossom = false
+			lavender_blossom = false
+			orange_blossom = false
+			yellow_blossom = false
+			red_blossom = false
 
 		[types.leaves_type.tconstruct]
 			earth_slime = true
@@ -69,6 +63,15 @@
 
 		[entries.wood_type.vanillabackport]
 			shelf = true
+
+		[entries.wood_type.another_furniture]
+			table = true
+			flower_box = true
+			shelf = true
+			drawer = true
+			shutter = true
+			bench = true
+			chair = true
 
 		[entries.leaves_type.quark]
 			hedge = true

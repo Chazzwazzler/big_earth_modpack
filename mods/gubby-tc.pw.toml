@@ -1,0 +1,8 @@
+name = "Gubby TC"
+filename = "tcgubby-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://www.dropbox.com/scl/fi/3rrj9oqjake5jhuntst0i/tcgubby-1.0.0.jar?rlkey=a5tk2bmtwwutfpod7ukcowoha&st=pp8vx7f7&dl=1"
+hash-format = "sha256"
+hash = "de6b80dab8226f0aa29792416e96aedac198e5d1b6eb742a7fa41c619940eaed"

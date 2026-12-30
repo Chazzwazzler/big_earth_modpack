@@ -38,7 +38,7 @@
 	management = false
 	tools = true
 	tweaks = true
-	world = true
+	world = false
 	mobs = false
 	client = false
 	experimental = false
@@ -52,7 +52,7 @@
 	"Feeding Trough" = false
 	Gravisand = false
 	"Iron Rod" = false
-	"Metal Buttons" = true
+	"Metal Buttons" = false
 	"Obsidian Plate" = false
 	"Pistons Move Tile Entities" = true
 	"Redstone Randomizer" = false
@@ -98,17 +98,17 @@
 	"Compressed Blocks" = false
 	"Duskbound Blocks" = false
 	"Framed Glass" = false
-	"Glass Item Frame" = true
+	"Glass Item Frame" = false
 	"Gold Bars" = false
-	Grate = true
+	Grate = false
 	Hedges = false
-	"Hollow Logs" = true
+	"Hollow Logs" = false
 	"Industrial Palette" = false
 	"Japanese Palette" = false
 	"Leaf Carpet" = false
 	Midori = false
-	"More Brick Types" = true
-	"More Mud Blocks" = true
+	"More Brick Types" = false
+	"More Mud Blocks" = false
 	"More Potted Plants" = true
 	"Nether Brick Fence Gate" = true
 	"Rainbow Lamps" = false
@@ -127,7 +127,7 @@
 	"Vertical Planks" = true
 	"Vertical Slabs" = true
 	"Wooden Posts" = true
-	"More Stone Variants" = false
+	"More Stone Variants" = true
 
 	[building.celebratory_lamps]
 		"Light Level" = 15
@@ -330,20 +330,23 @@
 
 [tools]
 	Abacus = false
-	"Ambient Discs" = true
+	"Ambient Discs" = false
 	"Ancient Tomes" = true
-	"Beacon Redirection" = true
+	"Beacon Redirection" = false
 	"Bottled Cloud" = false
 	"Color Runes" = false
-	"Endermosh Music Disc" = true
-	"Parrot Eggs" = true
+	"Endermosh Music Disc" = false
+	"Parrot Eggs" = false
 	"Pathfinder Maps" = false
 	Pickarang = false
 	"Seed Pouch" = false
-	"Skull Pikes" = true
-	"Slime In A Bucket" = true
-	"Torch Arrow" = true
+	"Skull Pikes" = false
+	"Slime In A Bucket" = false
+	"Torch Arrow" = false
 	Trowel = false
+
+	[tools.abacus]
+		"Max Counting Range" = 48
 
 		[tools.abacus.highlight_color]
 			A = 0.4
@@ -506,17 +509,17 @@
 	"Better Elytra Rocket" = false
 	"Campfires Boost Elytra" = false
 	"Compasses Work Everywhere" = true
-	"Coral On Cactus" = true
-	"Diamond Repair" = true
+	"Coral On Cactus" = false
+	"Diamond Repair" = false
 	"Double Door Opening" = true
-	"Dragon Scales" = true
-	"Dyeable Item Frames" = true
+	"Dragon Scales" = false
+	"Dyeable Item Frames" = false
 	Emotes = false
-	"Enhanced Ladders" = true
-	"Glass Shard" = true
-	"Gold Tools Have Fortune" = true
+	"Enhanced Ladders" = false
+	"Glass Shard" = false
+	"Gold Tools Have Fortune" = false
 	"Grab Chickens" = false
-	"Hoe Harvesting" = true
+	"Hoe Harvesting" = false
 	"Horses Swim" = true
 	"Improved Sponges" = true
 	"Lock Rotation" = false
@@ -524,24 +527,24 @@
 	"Map Washing" = true
 	"More Banner Layers" = true
 	"More Note Block Sounds" = true
-	"More Villagers" = true
+	"More Villagers" = false
 	"No Durability On Cosmetics" = false
 	"Pat The Dogs" = false
-	"Petals On Water" = true
+	"Petals On Water" = false
 	"Pig Litters" = false
 	"Poison Potato Usage" = false
 	"Reacharound Placing" = false
-	"Renewable Spore Blossoms" = true
+	"Renewable Spore Blossoms" = false
 	"Replace Scaffolding" = false
 	"Safer Creatures" = false
 	"Shulker Packing" = false
-	"Simple Harvest" = true
+	"Simple Harvest" = false
 	"Slabs To Blocks" = false
-	"Slimes To Magma Cubes" = true
-	"Snow Golem Player Heads" = true
-	"Utility Recipes" = true
+	"Slimes To Magma Cubes" = false
+	"Snow Golem Player Heads" = false
+	"Utility Recipes" = false
 	"Vexes Die With Their Masters" = true
-	"Villagers Follow Emeralds" = true
+	"Villagers Follow Emeralds" = false
 	"Zombie Villagers On Normal" = true
 
 	[tweaks.automatic_recipe_unlock]
@@ -766,22 +769,22 @@
 
 [world]
 	#(Ashen Trees)
-	"Ancient Wood" = true
-	"Azalea Wood" = true
-	"Big Stone Clusters" = true
+	"Ancient Wood" = false
+	"Azalea Wood" = false
+	"Big Stone Clusters" = false
 	#(Trumpet Trees)
 	"Blossom Trees" = false
-	"Cherry Grove Water Petals" = true
-	"Chorus Vegetation" = true
-	Corundum = true
-	"Fairy Rings" = true
-	"Fallen Logs" = true
-	"Glimmering Weald" = true
+	"Cherry Grove Water Petals" = false
+	"Chorus Vegetation" = false
+	Corundum = false
+	"Fairy Rings" = false
+	"Fallen Logs" = false
+	"Glimmering Weald" = false
 	"Monster Box" = false
 	"Nether Obsidian Spikes" = false
-	"New Stone Types" = true
-	"No More Lava Pockets" = true
-	Permafrost = true
+	"New Stone Types" = false
+	"No More Lava Pockets" = false
+	Permafrost = false
 	"Spiral Spires" = false
 
 	#(Ashen Trees)
@@ -813,6 +816,8 @@
 		#Blocks that stone clusters can replace. If you want to make it so it only replaces in one dimension,
 		#do "block|dimension", as we do for netherrack and end stone by default.
 		"Blocks To Replace" = ["minecraft:stone", "minecraft:andesite", "minecraft:diorite", "minecraft:granite", "minecraft:netherrack|minecraft:the_nether", "minecraft:end_stone|minecraft:the_end", "quark:limestone", "quark:jasper", "quark:slate"]
+		#If true, generate hints for JEI based on the config that shows all possible biomes. These may not be 100% accurate if you have unusual configs
+		"Generate Hints" = true
 
 		[world.big_stone_clusters.calcite]
 			Enabled = true
@@ -1184,6 +1189,10 @@
 		#Should a chunk have spikes, how many would the generator try to place
 		"Tries Per Chunk" = 4
 		"Big Spike Spawners" = true
+		#How many blocks deep do the spikes go into the ground
+		"Spike Depth" = 5
+		#The chance for any given Obsidian block in the spike to be Crying Obsidian (1 is 100%, 0 is 0%)
+		"Crying Obsidian Chance" = 0.05
 
 		[world.nether_obsidian_spikes.dimensions]
 			"Is Blacklist" = false
@@ -1351,13 +1360,13 @@
 				"Is Blacklist" = false
 
 [mobs]
-	Crabs = true
-	Forgotten = true
-	Foxhound = true
-	Shiba = true
-	Stonelings = true
-	Toretoise = true
-	Wraith = true
+	Crabs = false
+	Forgotten = false
+	Foxhound = false
+	Shiba = false
+	Stonelings = false
+	Toretoise = false
+	Wraith = false
 
 	[mobs.crabs]
 		"Enable Brewing" = true
@@ -1884,21 +1893,21 @@
 
 [oddities]
 	Backpack = true
-	Crate = true
-	Magnets = true
-	"Matrix Enchanting" = true
-	Pipes = true
-	"Tiny Potato" = true
-	"Totem Of Holding" = true
+	Crate = false
+	Magnets = false
+	"Matrix Enchanting" = false
+	Pipes = false
+	"Tiny Potato" = false
+	"Totem Of Holding" = false
 
 	[oddities.backpack]
 		#Set this to true to allow the backpacks to be unequipped even with items in them
 		"Super Op Mode" = false
-		"Enable Ravager Hide" = true
+		"Enable Ravager Hide" = false
 		"Items In Backpack Tick" = true
 		"Base Ravager Hide Drop" = 1
 		"Extra Chance Per Looting" = 0.5
-		"Allow Armor Stand Unloading" = true
+		"Allow Armor Stand Unloading" = false
 
 	[oddities.crate]
 		"Max Items" = 640

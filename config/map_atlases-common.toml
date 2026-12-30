@@ -11,15 +11,13 @@
 	# Default: 0
 	# Range: 0 ~ 64
 	pity_activation_map_count = 0
-	#If active, when Supplementaries is installed, the atlas will need to be filled with slice maps to be able to create new sliced maps
-	requires_slice_maps = false
 	#If 'true', Atlases will be able to store Empty Maps and auto-fill them as you explore.
 	enable_empty_map_entry_and_fill = true
 	#Locations of where an atlas will be scanned for. By default only hotbar will be scanned
 	#Allowed Values: MAIN_HAND, HOTBAR, HANDS, HOTBAR_AND_HANDS, INVENTORY
 	activation_locations = "HOTBAR_AND_HANDS"
 	#Allows players in creative to teleport using the atlas. Hold shift and press anywhere
-	creative_teleport = true
+	creative_teleport = false
 	#Marker id associated with the red pin button on the atlas screen. Set to empty string to disable
 	pin_marked_id = "map_atlases:pin"
 	#Shows light color on maps

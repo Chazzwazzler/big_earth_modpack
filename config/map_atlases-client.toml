@@ -1,6 +1,6 @@
 [minimap]
 	#If 'true', the Mini-Map of the Active Map will be drawn on the HUD while the Atlas is active.
-	enabled = true
+	enabled = false
 	#Hides minimap when inventory is open
 	hide_when_inventory_is_open = false
 	#Hides minimap when the F3 debug screen is open

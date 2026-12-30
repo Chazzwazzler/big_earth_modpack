@@ -1,0 +1,38 @@
+{
+  "logbegone": {
+    "phrases": [
+      "Disconnecting VANILLA connection attempt",
+      "Detected setBlock in a far chunk",
+      "Failed to parse leaf color",
+      "had its color provider replaced with",
+      "because the mod is not loaded",
+      "Detected block scheduled tick access in a far chunk",
+      "Channels ",
+      "could not be read. If this is a development environment",
+      "Error loading class:",
+      "@Mixin target",
+      "Discarding @Unique public method",
+      "BeforeConstant",
+      "is tainted by",
+      "Could not detect recipe type for recipe 'create:",
+      "Error unifying recipe 'tconstruct:tools/materials/composite/",
+      "minecraft:loot_table]:create_connected:blocks/dye_depot_",
+      "Object with ID railways:",
+      "Object with ID create_bb:",
+      "could not find uniform named",
+      "could not find sampler named",
+      "Loading shader with type:",
+      "Shader loaded sucessfully",
+      "Constructing module",
+      "Registering model layer quark:",
+      "Registering config factory for mod",
+      "Successful registration of singleton variable",
+      "[JEMI] Collecting data for",
+      "Loading JEI data for",
+      "Starting version check at",
+      "Found status:"
+    ],
+    "regex": [
+    ]
+  }
+}

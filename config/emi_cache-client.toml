@@ -1,0 +1,8 @@
+#EMI Cache client settings
+[cache]
+	#Cache EMI's raw item index between reloads.
+	enabled = true
+	#Reject cache files larger than this many MiB.
+	# Default: 64
+	# Range: 1 ~ 512
+	maxFileSizeMiB = 64

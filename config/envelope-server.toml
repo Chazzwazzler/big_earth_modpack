@@ -62,22 +62,22 @@
 [charred_pigeon]
 	#Charred Pigeons can spawn naturally in '#envelope:allows_charred_pigeon_spawns' biomes.
 	#Default: true
-	spawns_naturally = true
+	spawns_naturally = false
 	#Chance of a Charred Pigeon carrying mail when spawned.
 	# Default: 0.2
 	# Range: 0.0 ~ 1.0
-	mail_chance = 0.2
+	mail_chance = 0.0
 	#Seconds that the target will be ignited for when Charred Pigeon attacks them.
 	# Default: 3.0
 	# Range: 0.0 ~ 999.0
-	ignite_seconds = 3.0
+	ignite_seconds = 0.0
 	#Charred Pigeon will convert into a regular Pigeon when it stays outside of the ultrawarm dimension for some time.
 	#Default: true
 	convert_into_regular = true
 	#Time (in ticks) Charred Pigeon needs to stay outside of the ultrawarm dimension to convert into a regular Pigeon.
 	# Default: 300
 	# Range: > 0
-	convert_into_regular_ticks = 300
+	convert_into_regular_ticks = 0
 
 [bat]
 	#At night, Bat works at mail service as a service courier.
@@ -158,15 +158,15 @@
 	seal_remove_duration = 10
 	#Soulbound Seal Stamp item is enabled. If set to false, item will not be craftable and usable.
 	#Default: true
-	soulbound_seal_stamp_enabled = true
+	soulbound_seal_stamp_enabled = false
 	#Soulbound Seal Stamp will have durability which will decrease on each seal application.
 	#If durability reaches 0 - Soulbound Seal Stamp will be converted into a regular Seal Stamp.
-	soulbound_seal_stamp_consumable = true
+	soulbound_seal_stamp_consumable = false
 	#Soulbound Seal Stamp will create a seal lock when the item is sealed.
 	#Seal lock keeps the item in owner's inventory when they die, and prevents other players from removing the seal until the owner dies.
-	soulbound_seal_stamp_creates_lock = true
+	soulbound_seal_stamp_creates_lock = false
 	#Owner (sealer) can remove locked seal (created by Soulbound Seal Stamp or commands) regardless of its lock status.
-	soulbound_seal_owner_bypasses_lock = true
+	soulbound_seal_owner_bypasses_lock = false
 
 [delivery]
 	#Distance (in blocks) above and to the side of the mailbox where the courier disappears (transitions to the traveling phase).

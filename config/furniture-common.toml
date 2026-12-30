@@ -1,7 +1,7 @@
 #Mirror reflections.
 [Mirror]
 	#Mirrors render live reflections. Disable for better performance.
-	enableReflections = false
+	enableReflections = true
 	#Distance in blocks within which mirrors render reflections.
 	# Default: 24
 	# Range: 4 ~ 64
@@ -11,7 +11,7 @@
 	# Range: 1 ~ 8
 	maxMirrors = 4
 	#Reflections are slightly blurred like old glass.
-	enableBlur = true
+	enableBlur = false
 	#How far in blocks a mirror reflects the world.
 	# Default: 24
 	# Range: 4 ~ 64
@@ -178,25 +178,25 @@
 #Info tooltips that appear when looking at a block. Only affects your own screen.
 ["Info Tooltips"]
 	#Shows an info tooltip when looking at a fish tank.
-	showFishTankInfo = true
+	showFishTankInfo = false
 	#Shows an info tooltip when looking at a wardrobe.
-	showWardrobeInfo = true
+	showWardrobeInfo = false
 	#Shows an info tooltip when looking at a bin.
-	showBinInfo = true
+	showBinInfo = false
 	#Shows an info tooltip when looking at a telescope.
-	showTelescopeInfo = true
+	showTelescopeInfo = false
 	#Shows an info tooltip when looking at a lamp.
-	showLampInfo = true
+	showLampInfo = false
 	#Shows an info tooltip when looking at a cash register.
-	showCashRegisterInfo = true
+	showCashRegisterInfo = false
 	#Shows an info tooltip when looking at a steam vent.
-	showSteamVentInfo = true
+	showSteamVentInfo = false
 	#Shows an info tooltip when looking at a boat in a jar.
-	showBoatInAJarInfo = true
+	showBoatInAJarInfo = false
 	#Shows an info tooltip when looking at a damaged pells.
-	showPellsInfo = true
+	showPellsInfo = false
 	#Shows the health and armor of a pells while you hold a weapon.
-	showPellsStats = true
+	showPellsStats = false
 
 #Ambient sounds and their volume.
 [Misc]

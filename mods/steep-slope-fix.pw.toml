@@ -1,0 +1,8 @@
+name = "Steep Slope Fix"
+filename = "mc-258859-1.0+1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/gzfqBTYf/versions/x688NRQ5/mc-258859-1.0%2B1.21.jar?mr_download_reason=standalone"
+hash-format = "sha256"
+hash = "7601ce2693eed5c68991af7166af22249a06f936909881a3072e2814dcf878b5"

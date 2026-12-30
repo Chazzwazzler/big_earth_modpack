@@ -73,21 +73,6 @@ globalExecutorParallelism = "default"
 	# 
 	disableLoggingShutdownHook = "default"
 
-	[clientSideConfig.modifyMaxVDConfig]
-		# ================================================================
-		# (Default: true) Whether to modify maximum view distance
-		enabled = "default"
-		# ================================================================
-		# (Default: 43) Max render distance allowed in game options
-		maxViewDistance = "default"
-		# ================================================================
-		# (Default: true) Enable client-side support for extended render distance protocol (c2me:ext_render_distance_v1)
-		# This allows requesting render distances higher than 127 chunks from the server
-		# 
-		# Note: The server must advertise support this protocol for this to work
-		# 
-		enableExtRenderDistanceProtocol = "default"
-
 [vanillaWorldGenOptimizations]
 	# ================================================================
 	# (Default: true) Whether to use density function compiler to accelerate world generation
@@ -125,39 +110,6 @@ globalExecutorParallelism = "default"
 	# (Default: true) Whether to enable StructureWeightSampler optimizations to accelerate world generation
 	# 
 	optimizeStructureWeightSampler = "default"
-
-[noTickViewDistance]
-	# ================================================================
-	# (Default: 21) No-tick view distance max concurrent chunk loads 
-	#  Lower this for a better latency and higher this for a faster loading
-	maxConcurrentChunkLoads = "default"
-	# ================================================================
-	# (Default: true) Enable server-side support for extended render distance protocol (c2me:ext_render_distance_v1)
-	# This allows requesting render distances higher than 127 chunks from the server
-	# 
-	enableExtRenderDistanceProtocol = "default"
-	# ================================================================
-	# (Default: false) Whether to ensure correct chunks within normal render distance 
-	#  This will send chunks twice increasing network load
-	ensureChunkCorrectness = "default"
-	# ================================================================
-	# (Default: 200) Applies a multiplier *in percentage* to the target chunk sending rate from vanilla
-	# Setting this to 0 disables rate limiting
-	# 
-	# Defaults to 200, which is 200%
-	# 
-	chunkSendingSpeedMultiplierPercentage = "default"
-
-[ioSystem]
-	# ================================================================
-	# (Default: 8192) Soft limit for io worker nbt cache
-	chunkDataCacheSoftLimit = "default"
-	# ================================================================
-	# (Default: 32678) Hard limit for io worker nbt cache
-	chunkDataCacheLimit = "default"
-	# ================================================================
-	# (Default: true) Whether to use the optimized implementation of IO system
-	replaceImpl = "default"
 
 [chunkSystem]
 	# ================================================================
@@ -264,3 +216,51 @@ globalExecutorParallelism = "default"
 		# Please preserve quotes so this config don't break
 		# 
 		mode = "default"
+
+[noTickViewDistance]
+	# ================================================================
+	# (Default: 21) No-tick view distance max concurrent chunk loads 
+	#  Lower this for a better latency and higher this for a faster loading
+	maxConcurrentChunkLoads = "default"
+	# ================================================================
+	# (Default: true) Enable server-side support for extended render distance protocol (c2me:ext_render_distance_v1)
+	# This allows requesting render distances higher than 127 chunks from the server
+	# 
+	enableExtRenderDistanceProtocol = "default"
+	# ================================================================
+	# (Default: false) Whether to ensure correct chunks within normal render distance 
+	#  This will send chunks twice increasing network load
+	ensureChunkCorrectness = "default"
+	# ================================================================
+	# (Default: 200) Applies a multiplier *in percentage* to the target chunk sending rate from vanilla
+	# Setting this to 0 disables rate limiting
+	# 
+	# Defaults to 200, which is 200%
+	# 
+	chunkSendingSpeedMultiplierPercentage = "default"
+
+	[clientSideConfig.modifyMaxVDConfig]
+		# ================================================================
+		# (Default: true) Whether to modify maximum view distance
+		enabled = "default"
+		# ================================================================
+		# (Default: 43) Max render distance allowed in game options
+		maxViewDistance = "default"
+		# ================================================================
+		# (Default: true) Enable client-side support for extended render distance protocol (c2me:ext_render_distance_v1)
+		# This allows requesting render distances higher than 127 chunks from the server
+		# 
+		# Note: The server must advertise support this protocol for this to work
+		# 
+		enableExtRenderDistanceProtocol = "default"
+
+[ioSystem]
+	# ================================================================
+	# (Default: true) Whether to use the optimized implementation of IO system
+	replaceImpl = "default"
+	# ================================================================
+	# (Default: 8192) Soft limit for io worker nbt cache
+	chunkDataCacheSoftLimit = "default"
+	# ================================================================
+	# (Default: 32678) Hard limit for io worker nbt cache
+	chunkDataCacheLimit = "default"

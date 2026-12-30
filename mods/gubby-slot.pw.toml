@@ -1,0 +1,8 @@
+name = "Gubby Slot"
+filename = "slotgubby-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://www.dropbox.com/scl/fi/xgj831g5w0vrm54412t66/slotgubby-1.0.0.jar?rlkey=9i9f7kwii7y8d1qqh3tkood20&st=c6lua59v&dl=1"
+hash-format = "sha256"
+hash = "f681de98bbdf74bf1507985689e5da2a8e0a7068b3d60900198498c2a46ad187"
