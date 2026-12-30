@@ -1,13 +1,13 @@
 name = "Separate Sable Render Distance (Create Aeronautics Addon)"
-filename = "SSRD-2.1.1-beta-1.21.1.jar"
+filename = "SSRD-2.1.3-1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/fJ183v3D/versions/1yrCelAs/SSRD-2.1.1-beta-1.21.1.jar"
+url = "https://cdn.modrinth.com/data/fJ183v3D/versions/tcD1DJlf/SSRD-2.1.3-1.21.1.jar"
 hash-format = "sha512"
-hash = "0858d3c59ab45c3ae388b0c9be4de38558f0541553d1c0bd7df2686eec4bf7d7f8b77bc20e38dce567c1c3ea25602ca78d0719c500606762adb1a39c6c088450"
+hash = "0409e0b555cb04a2a52e214743a88c772dd1291fabc99d07b03828cecec7b1f5b1d146d9538afba8af757290e79381163f347f37ac4aa550e8b30127ac3c2aa8"
 
 [update]
 [update.modrinth]
 mod-id = "fJ183v3D"
-version = "1yrCelAs"
+version = "tcD1DJlf"

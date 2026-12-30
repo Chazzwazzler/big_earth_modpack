@@ -1,13 +1,13 @@
 name = "Furniture with create and sable compat"
-filename = "createfurnitureseats-5.0.jar"
+filename = "createfurnitureseats-6.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/W2K5jx3j/versions/nCfG3qog/createfurnitureseats-5.0.jar"
+url = "https://cdn.modrinth.com/data/W2K5jx3j/versions/rI49HsJO/createfurnitureseats-6.0.jar"
 hash-format = "sha512"
-hash = "5edde6a6ed78856a299f65f67adc558559a6cf36db9911d544e1a1da1fa6d79e308f63c32e30ef55999085a17eaf7e4b9592d4945c595bbf79808e723a406609"
+hash = "0a4b2c2e41e91f70aaee82449de60545bfbd10b2de6f8d36e185d6b8d4c71b417bc0f52b2da0d7672ee77ae2ea73e66bf3b13ab2e5b400880b44d8a6efa32f06"
 
 [update]
 [update.modrinth]
 mod-id = "W2K5jx3j"
-version = "nCfG3qog"
+version = "rI49HsJO"
