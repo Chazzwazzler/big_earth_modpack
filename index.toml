@@ -446,7 +446,7 @@ hash = "cae5ba66971b2f61e0b523c5aeb8b8d4fa806f0bea8a1709860e4fea94426ac9"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "adfb7560fe209022f78ea99d5ad69a20e60cb06d7d81bc723ae890b402745082"
+hash = "58998f10a037e4bf201f2207d37778826ce35a6687c76c99d68bb95ac89562a9"
 
 [[files]]
 file = "config/better-advanced-tooltips-client.toml"
@@ -906,15 +906,15 @@ hash = "8616788aea513d470e05b80c2b0c3f99b57cc57ba0a4985a0475e59ecc077eb0"
 
 [[files]]
 file = "config/fancymenu/customization/options_screen_layout.txt"
-hash = "adc4f9b904c629e113c13d5bac378cd10defac33eb031e4c736ecefa613ae684"
+hash = "6b7d85bd4659a6f971e56863ad3a11099aba3dd111496f088ff532ca7abd77eb"
 
 [[files]]
 file = "config/fancymenu/customization/options_screen_layout_1.txt"
-hash = "ec0e2ee58a16f780960955910917b4ad271581cf0cc243654f7ad226b7240d85"
+hash = "46e60c55fd98645406ffceee9d097881ab82efe068fcb7bc361270a326c5d08c"
 
 [[files]]
 file = "config/fancymenu/customization/pause_screen_layout.txt"
-hash = "9b63cb825f3e6277686b8af1aca144062a9fcee512aeac591ac976ff3f24057b"
+hash = "522096bbca22425b89813ec2b274f46a4f17bf05135db8d6c55ab3ea3a71a426"
 
 [[files]]
 file = "config/fancymenu/customization/ponder_layout.txt"
@@ -1081,24 +1081,8 @@ file = "config/jei/client/default/jei-mod-id-format.ini"
 hash = "e64349cae34367965848d7fb390dcd6a52d23c012c4711005a70084d958cee67"
 
 [[files]]
-file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "6a056e5b8ee6296262f0e69d24cdaf72c2a011ff50d5608d81a3046ed7a2c5fd"
-
-[[files]]
-file = "config/jei/client/ingredient-list-type-sort-order.ini"
-hash = "5a358e1627892af8cf0c2483fc6759f96cec45a8c2a4ff19816ab5c1cf2ec34d"
-
-[[files]]
-file = "config/jei/client/recipe-category-sort-order.ini"
-hash = "5150abbf2466dc867e116787abe27fbcd8059794eaeadb0b29428be5aa7e03cd"
-
-[[files]]
 file = "config/jei/server/world/default/jei-server.ini"
-hash = "729cd9f0817c7870e5c22d77b4db4b5f98d78c86c6f3214dcb777f5e720ee703"
-
-[[files]]
-file = "config/jei/world/local/New World/lookupHistory.json"
-hash = "c213145639f06a7c46f918e93bbe516377dbb043340b46aaf39f3593d95d8684"
+hash = "67e048450807d300d46f24cc80564620e6af82a7db2c3231e43c2a465bfa7be0"
 
 [[files]]
 file = "config/jeioptimizations.properties"
@@ -1194,7 +1178,7 @@ hash = "ce8ab190281862b0554c92043c2bf8af106fbe4116bcd6dab433f6506781dbc0"
 
 [[files]]
 file = "config/lmft.json"
-hash = "2db3ac5121e652fc89122055e032f034f433fe4764acb2e93af9c88848267178"
+hash = "adf033fbaab1635ff69880952817366a1abe84ff586504abc29ac96f13454f91"
 
 [[files]]
 file = "config/loconautics-client.toml"
@@ -1255,10 +1239,6 @@ hash = "ee24e2b1bc100942a1c605f996255742cd6a5bb3662877aa906bc301100ccf27"
 [[files]]
 file = "config/modernfix-mixins.properties"
 hash = "db70660c624ea97aefa00b8bd66e9dba2ea12e1aca4d7b95fc3fa2a56fb16273"
-
-[[files]]
-file = "config/modtabs.json"
-hash = "c949aa84c08d90be3bc6586492eef277f8117e58bd384c9775e5d98cdc82f221"
 
 [[files]]
 file = "config/moonlight-client.toml"
@@ -1383,10 +1363,6 @@ file = "config/reliable_advancements.json"
 hash = "48ac94f9f164444e83422f4213afdb3632da1144fb23884de05b0c1198fa5588"
 
 [[files]]
-file = "config/reliable_advancements_edits/tabs.json"
-hash = "411a6482c50240b5f3af6ea46a2f85f027bc4df93d5138f4dfb8a05b283f79fe"
-
-[[files]]
 file = "config/reliable_advancements_layout.json"
 hash = "4b0e5038826bbf6aa8b575c83de5ab76f3e590027a39e7432b311951a5a50588"
 
@@ -1435,10 +1411,6 @@ file = "config/saturn-optimizations.toml"
 hash = "f18ce3963bfb77822357b4a45f901cd036113a607d284ffcb074dcbfac6792c1"
 
 [[files]]
-file = "config/screenshot_viewer-client.toml"
-hash = "aecd7ba6acb02ad32dd077f79db5c9a6bbd0cd0513df6e4b0150f7a8dbcd8a92"
-
-[[files]]
 file = "config/seedgen.json"
 hash = "7558692eff4cc4e15f8ce853d2ee557443d90b32a6680b25b7e1a9ca7ba77346"
 
@@ -1485,22 +1457,6 @@ hash = "047eea613491b7cbdda0cabbd47908a785328217e48f90be6e384df2835aad21"
 [[files]]
 file = "config/sound_physics_remastered/soundphysics.properties"
 hash = "9573c64dd047712ef1c7ec7f8e2a2b442906f7272eb0c0c73986fc876a3e6235"
-
-[[files]]
-file = "config/spark/activity.json"
-hash = "279754883f21224d7b8fbdee48b112eae934aefd2dcc7559ef322b437d05accb"
-
-[[files]]
-file = "config/spark/config.json"
-hash = "992ba9f3a4a7ce3de112eb95575328956fdc3ce6781c455ebce7b23db7e7da42"
-
-[[files]]
-file = "config/spark/tmp-client/about.txt"
-hash = "8057ccf4540ea269b0fc332225859f44d8f3a55d891fa2e7a3447b6202658d2a"
-
-[[files]]
-file = "config/spark/tmp/about.txt"
-hash = "8057ccf4540ea269b0fc332225859f44d8f3a55d891fa2e7a3447b6202658d2a"
 
 [[files]]
 file = "config/spyglass-improvements/settings.json"
