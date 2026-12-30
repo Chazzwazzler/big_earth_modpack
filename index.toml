@@ -446,7 +446,7 @@ hash = "cae5ba66971b2f61e0b523c5aeb8b8d4fa806f0bea8a1709860e4fea94426ac9"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "b08dfb0a730096f6c0f06ecd396dfd5f1f96cc5a7d4ba4734fb053289ec34ef0"
+hash = "cc753a060f5e598e903850235d30fa010773a0622e719916d60bc8303dd963f3"
 
 [[files]]
 file = "config/better-advanced-tooltips-client.toml"
@@ -2627,7 +2627,7 @@ metafile = true
 
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
-hash = "195f7b3fc29f010350348c0a89166fff363880e93cb3a0fa5873ef7fce7b5faf"
+hash = "48a99b61df2a0b57c1cc34cd06a3abcefcb01dad07a8c441c55e05b2e719a849"
 metafile = true
 
 [[files]]
@@ -2727,7 +2727,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "fd7473a15dd771e7a7f53159840799afffc62dda2abc4ee95d7ee0cbeac569b2"
+hash = "6bc897a30555022634678322b8b27e3405005767c6f30175e27520d276ec9c5d"
 metafile = true
 
 [[files]]
